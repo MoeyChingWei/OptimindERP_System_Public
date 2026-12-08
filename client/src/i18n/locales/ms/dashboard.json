@@ -1,0 +1,63 @@
+{
+  "title": "Gambaran Keseluruhan Dashboard",
+  "welcome": "Selamat kembali, {{name}}!",
+  "cards": {
+    "pendingApprovals": "Kelulusan Tertangguh",
+    "purchaseRequests": "Permintaan Pembelian",
+    "purchaseOrders": "Pesanan Pembelian",
+    "monthlySpending": "Perbelanjaan Bulanan"
+  },
+  "charts": {
+    "purchasingTrend": "Trend Pembelian",
+    "spendingByCategory": "Perbelanjaan Mengikut Kategori"
+  },
+  "quickActions": {
+    "title": "Tindakan Pantas",
+    "createPurchaseRequest": "Cipta Permintaan Pembelian",
+    "trackingItems": "Item Penjejakan",
+    "approveRequests": "Luluskan Permintaan",
+    "createPurchaseOrder": "Cipta Pesanan Pembelian",
+    "viewPurchaseOrders": "Lihat Pesanan Pembelian"
+  },
+  "recentActivity": {
+    "title": "Aktiviti Terkini",
+    "noNewActivity": "Tiada aktiviti baharu"
+  },
+  "overview": {
+    "workspaceOverview": "Gambaran Keseluruhan Ruang Kerja",
+    "actionCentre": "Pusat Tindakan",
+    "notifications": "Notifikasi",
+    "unreadUpdates_one": "{{count}} kemas kini belum dibaca",
+    "unreadUpdates_other": "{{count}} kemas kini belum dibaca",
+    "openWorkspace": "Buka ruang kerja",
+    "operationsSnapshot": "Ringkasan operasi",
+    "liveWorkload": "Beban kerja langsung",
+    "keepWorkFlowing": "Pastikan kerja berjalan lancar",
+    "workFlowingHint": "Utamakan item yang memerlukan keputusan atau susulan hari ini.",
+    "allClear": "Semua selesai",
+    "actionRequired": "Tindakan diperlukan",
+    "startTask": "Mulakan tugas",
+    "roles": {
+      "employee": "Kerja Saya", "manager": "Gambaran Keseluruhan Pengurus Jabatan", "departmentExecutive": "Gambaran Keseluruhan Eksekutif Jabatan", "finance": "Pusat Kawalan Perbendaharaan", "payment": "Operasi Pembayaran"
+    },
+    "roleSubtitles": {
+      "employee": "Permintaan, pesanan pembelian dan item penjejakan anda di satu tempat.", "management": "Pantau pembelian jabatan, penggunaan bajet dan kerja yang menunggu tindakan.", "finance": "Semak kelulusan invois, penyerahan bajet dan pengecualian kewangan.", "payment": "Utamakan pembayaran pembekal yang akan tiba, lewat dan selesai."
+    },
+    "quickActions": {
+      "departmentBudget": "Bajet jabatan", "supplierInvoiceApproval": "Kelulusan invois pembekal", "paymentProcessing": "Pemprosesan pembayaran", "budgetAdjustment": "Pelarasan bajet", "submitNextMonthBudget": "Hantar bajet bulan hadapan", "budgetControlCentre": "Pusat kawalan bajet"
+    },
+    "financeQueue": {
+      "invoiceApprovals": "Kelulusan invois", "invoiceApprovalsHint": "Invois pembekal menunggu semakan", "nextMonthBudgetApprovals": "Kelulusan bajet bulan hadapan", "nextMonthBudgetApprovalsHint": "Bajet jabatan menunggu semakan"
+    },
+    "paymentQueue": { "readyForPayment": "Sedia untuk pembayaran", "readyForPaymentHint": "Pembayaran pembekal dalam giliran" },
+    "emptyQueue": "Tiada {{label}} menunggu",
+    "draftNeedsAttention_one": "{{count}} permintaan draf memerlukan perhatian anda",
+    "draftNeedsAttention_other": "{{count}} permintaan draf memerlukan perhatian anda",
+    "noUnfinishedDrafts": "Tiada draf belum selesai — anda telah menyelesaikan semuanya",
+    "workflowItemsWaiting_one": "{{count}} item aliran kerja menunggu tindakan",
+    "workflowItemsWaiting_other": "{{count}} item aliran kerja menunggu tindakan",
+    "noWorkflowItemsWaiting": "Tiada item aliran kerja menunggu tindakan"
+  },
+  "userGuide": "Panduan Pengguna",
+  "journey": { "title": "Perjalanan permintaan saya", "progress": "Kemajuan permintaan", "description": "Pandangan jelas setiap permintaan yang telah anda mulakan.", "keepMoving": "Pastikan permintaan bergerak dengan melengkapkan draf dan menyemak kemas kini status.", "complete": "{{count}}% selesai" }
+}

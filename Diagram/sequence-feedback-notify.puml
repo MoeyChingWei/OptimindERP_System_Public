@@ -1,0 +1,32 @@
+@startuml
+title Sequence Diagram - Feedback Submission and Admin View
+
+actor User
+actor Admin
+participant "Feedback Page" as Page
+participant "Feedback Service" as Feedback
+participant "Notification Service" as Notify
+database "Feedback Database" as DB
+
+User -> Page: Choose feedback type and write feedback
+User -> Page: Click Submit
+Page -> Feedback: Submit feedback
+
+alt Feedback type or description invalid
+  Feedback --> Page: Return validation message
+  Page --> User: Show validation message
+else Feedback details valid
+  Feedback -> DB: Save feedback as OPEN
+  Feedback -> Notify: Notify Admin
+  Notify --> Admin: New feedback notification
+  Feedback --> Page: Return submission confirmation
+  Page --> User: Show own feedback history
+end
+
+Admin -> Page: Open Settings > Feedback
+Page -> Feedback: Request all feedback records
+Feedback -> DB: Load submitted feedback records
+DB --> Feedback: Feedback records
+Feedback --> Page: Show feedback table
+Page --> Admin: View feedback table and details
+@enduml

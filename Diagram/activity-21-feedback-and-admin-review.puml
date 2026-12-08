@@ -1,0 +1,25 @@
+@startuml
+title Activity 21 - Feedback Submission
+
+|User|
+start
+:Open Settings > Feedback;
+:Choose a feedback type;
+:Write feedback;
+:Click Submit;
+
+|System|
+:Check the feedback details;
+if (Details are valid?) then (yes)
+  :Save the feedback;
+  :Send a notification to Admin;
+  |User|
+  :See submission confirmation
+and feedback history;
+  stop
+else (no)
+  |User|
+  :See the required-field message;
+  stop
+endif
+@enduml

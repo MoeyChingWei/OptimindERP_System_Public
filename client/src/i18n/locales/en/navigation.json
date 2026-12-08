@@ -1,0 +1,21 @@
+{
+  "sidebar": {
+    "overview": "Overview",
+    "purchasing": "Purchasing",
+    "budgetManagement": "Budget Management",
+    "userAccess": "User Access",
+    "supplierOverview": "Supplier Overview",
+    "trackingItem": "Tracking Item",
+    "chatbot": "AI Assistant",
+    "aiAgents": "Specialist AI Agents",
+    "settings": "Settings",
+    "otherModules": "Other modules",
+    "expandMenu": "Expand menu",
+    "collapseMenu": "Collapse menu"
+  },
+  "breadcrumb": {
+    "home": "Home",
+    "back": "Back",
+    "details": "Details"
+  }
+}

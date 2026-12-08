@@ -1,0 +1,44 @@
+@startuml
+title Sequence Diagram - Supplier Invoice and Payment
+
+actor Supplier
+actor "Treasury / Finance Officer" as Finance
+actor "Payment Team" as PaymentTeam
+participant "Supplier Finance Pages" as Page
+participant "Supplier Finance Service" as FinanceService
+participant "Notification Service" as Notify
+database "Workflow Database" as DB
+
+FinanceService -> DB: Create Supplier Invoice draft after GRN is received
+
+Supplier -> Page: Open invoice draft and submit invoice
+Page -> FinanceService: Submit Supplier Invoice
+FinanceService -> DB: Save invoice as SUBMITTED
+FinanceService -> Notify: Notify Finance Officers
+
+Finance -> Page: Open submitted Supplier Invoice
+Finance -> Page: Approve or reject invoice
+Page -> FinanceService: Save invoice decision
+
+alt Invoice rejected
+  FinanceService -> DB: Save invoice as REJECTED
+  FinanceService -> Notify: Notify supplier to update and resubmit
+  opt Supplier resubmits rejected invoice
+    Supplier -> Page: Update and resubmit invoice
+    Page -> FinanceService: Submit Supplier Invoice
+    FinanceService -> DB: Save invoice as SUBMITTED
+    FinanceService -> Notify: Notify Finance Officers
+  end
+else Invoice approved
+  FinanceService -> DB: Save invoice as APPROVED
+  FinanceService -> DB: Create payment as PENDING_PAYMENT
+  FinanceService -> Notify: Notify Payment Team and supplier
+
+  PaymentTeam -> Page: Open pending payment
+  PaymentTeam -> Page: Enter payment details and upload proof
+  PaymentTeam -> Page: Confirm payment
+  Page -> FinanceService: Process payment
+  FinanceService -> DB: Save payment as PAID
+  FinanceService -> Notify: Notify supplier that payment is complete
+end
+@enduml

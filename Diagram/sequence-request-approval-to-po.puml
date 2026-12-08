@@ -1,0 +1,53 @@
+@startuml
+title Sequence Diagram - Purchase Request Approval to Purchase Order
+
+actor Requester
+actor "Department Executive" as Executive
+actor Manager
+participant "Purchase Request Pages" as PRPage
+participant "Purchase Order Pages" as POPage
+participant "Budget Service" as Budget
+participant "Workflow Service" as Workflow
+participant "Notification Service" as Notify
+database "Workflow Database" as DB
+
+Requester -> PRPage: Submit saved purchase request
+PRPage -> Budget: Reserve department budget
+
+alt Budget unavailable
+  Budget --> PRPage: Budget reservation error
+  PRPage --> Requester: Show insufficient-budget message
+else Budget reserved
+  PRPage -> Workflow: Save request as SUBMITTED
+  Workflow -> DB: Save submitted request
+  Workflow -> Notify: Send approval notification
+
+  alt Employee request
+    Notify --> Executive: Notify same-department Executive
+    Executive -> PRPage: Open request and choose Approve or Reject
+  else Department Executive or Manager request
+    Notify --> Requester: Notify requester for self-approval
+    Requester -> PRPage: Open own request and choose Approve or Reject
+  end
+
+  PRPage -> Workflow: Save approval decision
+
+  alt Request rejected
+    Workflow -> Budget: Release reserved budget and inventory
+    Workflow -> DB: Save request as REJECTED
+    Workflow -> Notify: Notify requester
+  else Request approved
+    Workflow -> Budget: Commit reserved inventory and budget
+    Workflow -> DB: Save request as APPROVED
+    Workflow -> DB: Create Purchase Order draft
+    Workflow -> Notify: Notify requester
+
+    Executive -> POPage: Review and submit Purchase Order
+    POPage -> Workflow: Save Purchase Order as SUBMITTED
+    Workflow -> DB: Save submitted Purchase Order
+    Workflow -> Notify: Send Manager approval notification
+    Notify --> Manager: Notify Manager of pending Purchase Order
+    Manager -> POPage: Open Purchase Order approval
+  end
+end
+@enduml

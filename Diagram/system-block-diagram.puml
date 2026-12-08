@@ -1,0 +1,25 @@
+@startuml
+title System Block Diagram - OptiMind ERP
+
+skinparam componentStyle rectangle
+skinparam shadowing false
+skinparam defaultTextAlignment center
+top to bottom direction
+
+actor "System Users\nEmployees | Department Executives | Managers\nSuppliers | Finance Officers | Admin" as User
+
+rectangle "Web Frontend\nReact Single-Page Application" as Frontend
+rectangle "Backend Application\nNode.js and Express REST API" as Backend
+rectangle "Core Business Services\nAuthentication | Purchasing Workflow | Supplier Management\nFinance & Payment | Budget & Forecasting | Notifications\nFeedback | AI Assistant" as Services
+database "PostgreSQL Database\nPrisma ORM" as Database
+cloud "External Services\nGmail / SMTP | DeepSeek AI Provider" as External
+folder "File Storage\nUploaded documents, avatars, chat attachments\nand payment proofs" as Storage
+
+User --> Frontend : uses
+Frontend --> Backend : HTTPS API requests
+Backend --> Services : routes requests
+Services --> Database : read and save data
+Services --> External : email and AI requests
+Services --> Storage : save and retrieve files
+
+@enduml

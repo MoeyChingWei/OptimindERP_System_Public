@@ -1,0 +1,21 @@
+{
+  "sidebar": {
+    "overview": "Gambaran Keseluruhan",
+    "purchasing": "Pembelian",
+    "budgetManagement": "Pengurusan Belanjawan",
+    "userAccess": "Akses Pengguna",
+    "supplierOverview": "Gambaran Pembekal",
+    "trackingItem": "Penjejakan Item",
+    "chatbot": "Pembantu AI",
+    "aiAgents": "Agen AI Pakar",
+    "settings": "Tetapan",
+    "otherModules": "Modul lain",
+    "expandMenu": "Kembangkan menu",
+    "collapseMenu": "Runtuhkan menu"
+  },
+  "breadcrumb": {
+    "home": "Laman Utama",
+    "back": "Kembali",
+    "details": "Butiran"
+  }
+}

@@ -1,0 +1,74 @@
+@startuml
+title Activity 06-08 - Purchase Request Submission and Approval
+
+' Starts after Activity 05 has saved a valid purchase request draft.
+skinparam dpi 96
+skinparam defaultFontSize 15
+skinparam titleFontSize 22
+skinparam activityFontSize 15
+skinparam activityDiamondFontSize 13
+skinparam ArrowFontSize 13
+
+start
+:Requester: Open saved purchase request draft;
+:Requester: Review request details and click Submit;
+:System: Validate submitted request fields;
+if (Submitted request valid?) then (yes)
+  :System: Check and reserve the department budget;
+  if (Budget available?) then (yes)
+    if (Supplier inventory items selected?) then (yes)
+      :System: Reserve selected supplier inventory;
+      if (Inventory available?) then (yes)
+        :System: Set request status to SUBMITTED;
+      else (no)
+        :System: Release the reserved budget;
+        :System: Show inventory-unavailable message;
+        stop
+      endif
+    else (no)
+      :System: Set request status to SUBMITTED;
+    endif
+  else (no)
+    :System: Show insufficient-budget message;
+    stop
+  endif
+else (no)
+  :System: Show field validation errors;
+  stop
+endif
+
+:System: After workflow sync, detect the SUBMITTED request\nand identify the requester role;
+if (Requester is Employee?) then (yes)
+  :System: Route to a Department Executive in the same department;
+elseif (Requester is Department Executive?) then (yes)
+  :System: Route to the requester for self-approval;
+else (Requester is Manager)
+  :System: Route to the requester for self-approval;
+endif
+if (Approver available?) then (yes)
+  :System: Send approval notification and email;
+else (no)
+  :System: Log that no approver is available;
+  stop
+endif
+
+:Approver: Open request approval detail;
+:Approver: Review requester, department, items and budget;
+:Approver: Choose Approve or Reject;
+if (Request approved?) then (yes)
+  :System: Commit selected supplier inventory, if reserved;
+  :System: Deduct the reserved budget amount;
+  :System: Set request status to APPROVED;
+  :System: Generate a Purchase Order draft;
+  :System: Notify the requester of approval after workflow sync;
+  :Approver: Open Purchase Order Review;
+  stop
+else (no)
+  :Approver: Enter rejection reason;
+  :System: Release reserved inventory and budget, if applicable;
+  :System: Set request status to REJECTED and save the reason;
+  :System: Notify the requester of rejection after workflow sync;
+  stop
+endif
+
+@enduml

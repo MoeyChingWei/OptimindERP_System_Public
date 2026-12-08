@@ -1,0 +1,33 @@
+@startuml
+title Activity 17 - Department Budget Overview and AI Prediction
+
+|Authorized User|
+start
+:Open Department Budget Overview;
+:Choose an available department,
+if permitted;
+
+|System|
+:Load current budget usage;
+:Load approved purchase-request history;
+:Load the department's spending trend;
+:Load any saved next-month AI prediction
+and planned procurement needs;
+
+|Authorized User|
+:Choose Budget History, AI Forecast
+or Spending Trend;
+
+if (Generate a new AI prediction?) then (yes)
+  |System|
+  :Analyse the department's purchasing history
+and planned procurement needs;
+  :Create and save a next-month prediction;
+  |Authorized User|
+  :View the generated AI prediction;
+  stop
+else (no)
+  :View the available budget information;
+  stop
+endif
+@enduml

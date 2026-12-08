@@ -1,0 +1,390 @@
+{
+  "moduleTitle": "Gambaran Keseluruhan Pembekal",
+  "userGuide": "Panduan Pengguna",
+  "notifications": {
+    "title": "Notifikasi",
+    "hint": "Kemas kini dan aktiviti terkini pihak pembekal.",
+    "latest": "Terkini ({{count}})",
+    "history": "Sejarah ({{count}})",
+    "markAllRead": "Tandakan semua telah dibaca",
+    "deleteAll": "Padam semua",
+    "deleteAllConfirm": "Padam semua notifikasi sejarah?",
+    "deleteOneConfirm": "Padam notifikasi ini?",
+    "type": {
+      "success": "kejayaan",
+      "warning": "amaran",
+      "info": "maklumat"
+    },
+    "messages": {
+      "noNotifications": "Tiada notifikasi sekarang.",
+      "noHistory": "Tiada sejarah notifikasi.",
+      "deleted": "Notifikasi dipadam",
+      "historyDeleted": "Sejarah notifikasi dipadam"
+    }
+  },
+  "statusCards": {
+    "pendingOrderAcknowledge": "Menunggu Pengakuan Pesanan",
+    "pendingDelivery": "Menunggu Penghantaran",
+    "pendingGrn": "Menunggu Nota Barang Diterima",
+    "discrepancy": "Percanggahan",
+    "received": "Diterima"
+  },
+  "modules": {
+    "orderAcknowledge": {
+      "title": "Pengakuan Pesanan",
+      "hint": "Semak dan akui pesanan pembelian yang masuk"
+    },
+    "delivery": {
+      "title": "Penghantaran",
+      "hint": "Urus kemajuan penghantaran dan kemas kini penghantaran yang dikemukakan"
+    },
+    "grn": {
+      "title": "Nota Barang Diterima",
+      "hint": "Jejak status nota barang diterima daripada pembelian"
+    },
+    "inventory": {
+      "title": "Inventori",
+      "hint": "Urus stok tersedia dan tahap pesanan semula"
+    },
+    "invoice": {
+      "title": "Invois Pembekal",
+      "hint": "Cipta dan urus invois pembekal"
+    },
+    "payment": {
+      "title": "Pembayaran Pembekal",
+      "hint": "Lihat status pemprosesan pembayaran dan sejarah pembayaran"
+    }
+  },
+  "invoice": {
+    "title": "Invois Pembekal",
+    "empty": "Tiada invois pembekal lagi.",
+    "actions": {
+      "back": "Kembali",
+      "view": "Lihat",
+      "submit": "Hantar invois",
+      "resubmit": "Hantar semula invois"
+    },
+    "status": { "draft": "Draf", "submitted": "Dihantar", "approved": "Diluluskan", "rejected": "Ditolak" },
+    "labels": { "pending": "Invois belum lengkap" },
+    "tabs": { "pending": "Menunggu kelulusan ({{count}})", "draft": "Draf ({{count}})", "approved": "Diluluskan ({{count}})", "rejected": "Ditolak ({{count}})" },
+    "fields": {
+      "invoiceNumber": "Nombor invois",
+      "invoiceDate": "Tarikh invois",
+      "poNumber": "Nombor PO",
+      "grnNumber": "Nombor GRN / penghantaran",
+      "sourcePr": "Nombor PR",
+      "supplier": "Pembekal",
+      "paymentTerms": "Terma pembayaran",
+      "subtotal": "Jumlah kecil",
+      "taxTotal": "Jumlah cukai",
+      "grandTotal": "Jumlah keseluruhan",
+      "status": "Status",
+      "attachment": "Lampiran invois"
+    },
+    "detail": {
+      "title": "Butiran Invois Pembekal",
+      "information": "Maklumat invois",
+      "rejectionTitle": "Ulasan Finance",
+      "noRejectionReason": "Tiada sebab diberikan.",
+      "items": "Item invois",
+      "itemsHint": "Semak item yang telah diterima dan masukkan maklumat invois pembekal sebelum menghantar.",
+      "submitInformation": "Hantar invois"
+    },
+    "validation": {
+      "invoiceNumberRequired": "Masukkan nombor invois",
+      "invoiceDateRequired": "Masukkan tarikh invois"
+    },
+    "messages": {
+      "submitted": "Invois pembekal telah dihantar.",
+      "notFound": "Invois pembekal tidak ditemui."
+    }
+  },
+  "payment": {
+    "title": "Pembayaran Pembekal",
+    "empty": "Tiada rekod pembayaran ditemui.",
+    "accessRequired": "Akses pembekal diperlukan.",
+    "searchPlaceholder": "Cari pembayaran, invois atau PO...",
+    "status": { "pending": "Menunggu Pembayaran", "processing": "Sedang Diproses", "paid": "Selesai", "failed": "Gagal" },
+    "fields": { "paymentNumber": "Nombor Pembayaran", "invoiceNumber": "Nombor Invois", "amount": "Amaun", "status": "Status", "action": "Lihat", "paymentTerms": "Terma Pembayaran" },
+    "actions": { "view": "Lihat butiran", "back": "Kembali" },
+    "tabs": { "pending": "Menunggu ({{count}})", "completed": "Selesai ({{count}})" },
+    "summary": { "pendingCount": "Menunggu Pembayaran", "pendingAmount": "Amaun Menunggu", "completedCount": "Pembayaran Selesai", "completedAmount": "Amaun Selesai" },
+    "details": { "title": "Butiran Pembayaran", "currentStatus": "Status semasa", "invoiceDate": "Tarikh Invois", "paidDate": "Tarikh Dibayar", "method": "Kaedah Pembayaran", "reference": "Rujukan Transaksi", "processedBy": "Diproses Oleh", "remarks": "Catatan", "history": "Sejarah Pembayaran", "proof": "Bukti Pembayaran", "viewProof": "Lihat bukti", "downloadProof": "Muat turun" }
+  },
+  "orderAcknowledgement": {
+    "title": "Pengakuan Pesanan",
+    "list": {
+      "table": {
+        "orderNo": "No Pesanan",
+        "status": "Status",
+        "supplier": "Pembekal",
+        "items": "Item",
+        "total": "Jumlah",
+        "action": "Tindakan"
+      },
+      "filter": {
+        "filterByDate": "Tapis mengikut tarikh",
+        "searchPlaceholder": "Cari no pesanan, pembekal, item..."
+      },
+      "summary": "{{count}} rekod pengakuan",
+      "status": {
+        "pendingOrderAcknowledge": "Menunggu Pengakuan Pesanan",
+        "approved": "Diluluskan",
+        "rejected": "Ditolak"
+      },
+      "actions": {
+        "view": "Lihat",
+        "approve": "Lulus",
+        "reject": "Tolak",
+        "back": "Kembali"
+      },
+      "messages": {
+        "acknowledged": "{{poNumber}} telah diakui.",
+        "rejected": "{{poNumber}} telah ditolak.",
+        "noAcknowledgements": "Tiada pengakuan pesanan ditemui."
+      }
+    },
+    "detail": {
+      "title": "Butiran Pengakuan Pesanan",
+      "summary": {
+        "orderNumber": "Nombor Pesanan",
+        "createdDate": "Tarikh Dicipta",
+        "items": "Item",
+        "total": "Jumlah"
+      },
+      "info": {
+        "title": "Gambaran Pengakuan",
+        "sourcePr": "PR Sumber",
+        "purchaseRequester": "Pemohon Pembelian",
+        "createdBy": "Dicipta Oleh",
+        "supplier": "Pembekal",
+        "supplierEmail": "E-mel Pembekal",
+        "department": "Jabatan",
+        "paymentTerms": "Terma pembayaran",
+        "currentStatus": "Status Semasa",
+        "companyAddress": "Alamat Syarikat",
+        "rejectedBy": "Ditolak Oleh",
+        "rejectDescription": "Penerangan Penolakan"
+      },
+      "items": {
+        "title": "Item Pesanan",
+        "description": "Semak item pesanan pembelian sebelum meluluskan atau menolak pengakuan pesanan ini.",
+        "item": "Item {{index}}",
+        "fields": {
+          "description": "Penerangan",
+          "quantity": "Kuantiti",
+          "unit": "Unit",
+          "unitPrice": "Harga Seunit",
+          "lineTotal": "Jumlah Baris",
+          "assignedSupplier": "Pembekal Ditugaskan",
+          "supplierEmail": "E-mel Pembekal",
+          "noDescription": "Tiada penerangan diberikan",
+          "noSupplier": "Tiada pembekal dipilih"
+        }
+      },
+      "actions": {
+        "approve": "Lulus",
+        "reject": "Tolak",
+        "back": "Kembali"
+      },
+      "status": {
+        "pendingOrderAcknowledge": "Menunggu Pengakuan Pesanan",
+        "approved": "Diluluskan",
+        "rejected": "Ditolak"
+      },
+      "messages": {
+        "notFound": "Butiran pengakuan pesanan tidak ditemui."
+      },
+      "modal": {
+        "rejectTitle": "Tolak Pengakuan Pesanan",
+        "rejectLabel": "pesanan ini"
+      }
+    }
+  },
+  "delivery": {
+    "title": "Penghantaran",
+    "list": {
+      "table": {
+        "orderNo": "No Pesanan",
+        "status": "Status",
+        "supplier": "Pembekal",
+        "items": "Item",
+        "total": "Jumlah",
+        "action": "Tindakan"
+      },
+      "filter": {
+        "filterByDate": "Tapis mengikut tarikh",
+        "searchPlaceholder": "Cari no pesanan, pembekal, item..."
+      },
+      "summary": "{{count}} rekod penghantaran",
+      "status": {
+        "pendingDelivery": "Menunggu Penghantaran",
+        "delivered": "Dihantar"
+      },
+      "actions": {
+        "view": "Lihat",
+        "deliver": "Hantar",
+        "back": "Kembali"
+      },
+      "messages": {
+        "delivered": "{{deliveryNo}} ditanda sebagai dihantar.",
+        "noDeliveryRecords": "Tiada rekod penghantaran ditemui."
+      }
+    },
+    "detail": {
+      "title": "Butiran Penghantaran",
+      "summary": {
+        "orderNumber": "Nombor Pesanan (No Penghantaran)",
+        "createdDate": "Tarikh Dicipta",
+        "items": "Item",
+        "total": "Jumlah"
+      },
+      "info": {
+        "title": "Gambaran Penghantaran",
+        "sourcePr": "PR Sumber",
+        "originalOrderNo": "Nombor Pesanan Asal",
+        "purchaseRequester": "Pemohon Pembelian",
+        "createdBy": "Dicipta Oleh",
+        "supplier": "Pembekal",
+        "supplierEmail": "E-mel Pembekal",
+        "department": "Jabatan",
+        "currentStatus": "Status Semasa",
+        "companyAddress": "Alamat Syarikat"
+      },
+      "items": {
+        "title": "Item Penghantaran",
+        "description": "Semak penghantaran pesanan ini dan tandakan sebagai dihantar setelah penghantaran selesai."
+      },
+      "actions": {
+        "deliver": "Hantar",
+        "back": "Kembali"
+      },
+      "status": {
+        "pendingDelivery": "Menunggu Penghantaran",
+        "delivered": "Dihantar"
+      },
+      "messages": {
+        "notFound": "Butiran penghantaran tidak ditemui."
+      }
+    }
+  },
+  "grnStatus": {
+    "title": "Status Nota Barang Diterima",
+    "list": {
+      "table": { "orderNo": "No Pesanan", "status": "Status", "supplier": "Pembekal", "items": "Item", "reason": "Sebab" },
+      "filter": { "filterByDate": "Tapis mengikut tarikh", "searchPlaceholder": "Cari no pesanan, pembekal, item..." },
+      "summary": "{{count}} rekod nota barang diterima",
+      "status": { "pendingGrn": "Menunggu Nota Barang Diterima", "received": "Diterima", "discrepancy": "Percanggahan", "redeliveryInProgress": "Penghantaran semula sedang dijalankan", "resolvedAfterRedelivery": "Selesai selepas penghantaran semula" },
+      "actions": { "view": "Lihat", "back": "Kembali" },
+      "messages": {
+        "noGrnRecords": "Tiada rekod nota barang diterima ditemui."
+      }
+    },
+    "detail": {
+      "title": "Butiran Nota Barang Diterima",
+      "summary": { "orderNumber": "Nombor Pesanan", "createdDate": "Tarikh Dicipta", "items": "Item", "total": "Jumlah" },
+      "info": {
+        "title": "Gambaran Nota Barang Diterima", "sourcePr": "PR Sumber", "purchaseRequester": "Pemohon Pembelian", "createdBy": "Dicipta Oleh", "supplier": "Pembekal", "supplierEmail": "E-mel Pembekal", "department": "Jabatan", "currentStatus": "Status Semasa", "companyAddress": "Alamat Syarikat", "discrepancyReason": "Sebab Percanggahan"
+      },
+      "items": { "title": "Item Nota Barang Diterima", "description": "Semak butiran pesanan yang dihantar dan maklumat nota barang diterima." },
+      "actions": {
+        "createNewDelivery": "Cipta Penghantaran Baharu",
+        "back": "Kembali"
+      },
+      "status": { "pendingGrn": "Menunggu Nota Barang Diterima", "received": "Diterima", "discrepancy": "Percanggahan", "redeliveryInProgress": "Penghantaran semula sedang dijalankan", "resolvedAfterRedelivery": "Selesai selepas penghantaran semula" },
+      "messages": {
+        "notFound": "Butiran nota barang diterima tidak ditemui."
+      }
+    },
+    "createDelivery": {
+      "title": "Cipta Penghantaran Baharu",
+      "summary": { "orderNumber": "Nombor Pesanan (No Penghantaran)", "sourcePr": "PR Sumber", "items": "Item", "total": "Jumlah" },
+      "info": {
+        "title": "Gambaran Nota Barang Diterima", "sourcePr": "PR Sumber", "originalOrderNo": "Nombor Pesanan Asal", "purchaseRequester": "Pemohon Pembelian", "supplier": "Pembekal", "supplierEmail": "E-mel Pembekal", "department": "Jabatan", "companyAddress": "Alamat Syarikat", "discrepancyReason": "Sebab Percanggahan"
+      },
+      "items": {
+        "title": "Butiran Item (Diisi Pembekal)",
+        "description": "Kemas kini butiran item dan hantar untuk mencipta rekod Penghantaran Menunggu baharu.",
+        "item": "Item {{index}}",
+        "fields": { "description": "Penerangan", "quantity": "Kuantiti", "unit": "Unit", "unitPrice": "Harga Seunit ({{currency}})" },
+        "validation": { "descriptionRequired": "Penerangan diperlukan", "quantityRequired": "Kuantiti diperlukan", "unitRequired": "Unit diperlukan", "unitPriceRequired": "Harga seunit diperlukan" }
+      },
+      "actions": { "submitNewDelivery": "Hantar Penghantaran Baharu", "back": "Kembali" },
+      "status": { "pendingDelivery": "Menunggu Penghantaran" },
+      "messages": { "created": "{{deliveryNo}} dicipta dengan status Menunggu Penghantaran.", "notFound": "Butiran GRN tidak ditemui.", "onlyFromDiscrepancy": "Penghantaran baharu hanya boleh dicipta daripada rekod percanggahan.", "redeliveryAlreadyCreated": "Penghantaran semula telah pun dicipta untuk percanggahan ini." }
+    }
+  },
+  "inventory": {
+    "back": "Gambaran Keseluruhan Pembekal",
+    "title": "Inventori Saya",
+    "description": "Jejak stok yang tersedia untuk pesanan dan penghantaran masuk.",
+    "add": "Tambah item inventori",
+    "edit": "Edit item inventori",
+    "saveChanges": "Simpan perubahan",
+    "itemImage": "Imej item",
+    "uploadImage": "Muat naik imej",
+    "removeImage": "Buang imej",
+    "imageFormats": "PNG, JPG atau WebP",
+    "itemPreview": "Pratonton item",
+    "itemName": "Nama item",
+    "itemNamePlaceholder": "Nama produk atau bahan",
+    "category": "Kategori",
+    "categoryPlaceholder": "Pilih kategori",
+    "unit": "Unit",
+    "quantity": "Kuantiti",
+    "reorderLevel": "Tahap pesanan semula",
+    "unitPrice": "Harga seunit",
+    "totalValue": "Jumlah nilai",
+    "available": "Tersedia",
+    "reserved": "Diperuntukkan",
+    "status": "Status",
+    "actions": "Tindakan",
+    "items": "Item",
+    "unitsOnHand": "Unit dalam stok",
+    "inventoryValue": "Nilai inventori",
+    "lowStockItems": "Item stok rendah",
+    "searchPlaceholder": "Cari item atau kategori",
+    "allStatuses": "Semua status",
+    "healthy": "Mencukupi",
+    "inStock": "Dalam stok",
+    "lowStock": "Stok rendah",
+    "outOfStock": "Stok habis",
+    "noMatching": "Tiada item inventori sepadan",
+    "noItems": "Tiada item inventori lagi",
+    "enterItemName": "Masukkan nama item",
+    "selectCategory": "Pilih kategori",
+    "deleteTitle": "Padam {{itemName}}?",
+    "deleteDescription": "Rekod inventori ini akan dibuang daripada senarai stok pembekal anda.",
+    "deleted": "Item inventori dipadam",
+    "added": "Item inventori ditambah",
+    "updated": "Item inventori dikemas kini",
+    "saveError": "Item inventori tidak dapat disimpan",
+    "deleteError": "Item inventori tidak dapat dipadam"
+  },
+  "overview": {
+    "workspace": "Ruang Kerja Pembekal",
+    "welcome": "Selamat kembali, {{name}}",
+    "subtitle": "Urus pesanan pembelian, penghantaran, nota barang diterima, invois dan pembayaran di satu tempat.",
+    "role": "Pembekal",
+    "notifications": "Notifikasi",
+    "unreadUpdates_one": "{{count}} kemas kini belum dibaca",
+    "unreadUpdates_other": "{{count}} kemas kini belum dibaca",
+    "viewNotifications": "Lihat notifikasi"
+  },
+  "common": {
+    "back": "Kembali",
+    "view": "Lihat",
+    "approve": "Lulus",
+    "reject": "Tolak",
+    "deliver": "Hantar",
+    "cancel": "Batal",
+    "delete": "Padam",
+    "save": "Simpan",
+    "submit": "Hantar",
+    "loading": "Memuatkan...",
+    "noData": "Tiada data",
+    "actions": "Tindakan",
+    "status": "Status",
+    "uncategorized": "Tidak Berkategori"
+  }
+}

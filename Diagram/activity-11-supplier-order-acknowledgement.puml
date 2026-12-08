@@ -1,0 +1,31 @@
+@startuml
+title Activity 11 - Supplier Order Acknowledgement
+
+|Supplier|
+start
+:Open supplier order acknowledgement notification;
+:Open Order Acknowledgement detail;
+:Review PO, items, quantities,\npayment terms and total;
+:Choose Approve or Reject;
+
+if (Reject?) then (yes)
+  :Enter rejection reason;
+  |System|
+  :Set acknowledgement status = REJECTED;
+  :Save rejection reason and supplier details;
+  :Sync the workflow;
+  :Notify the originating requester\nthat the supplier rejected the acknowledgement;
+  |Supplier|
+  :Return to Order Acknowledgement list;
+  stop
+else (no - Approve)
+  |System|
+  :Set acknowledgement status = APPROVED;
+  :Create delivery record with status = PENDING_DELIVERY;
+  :Save and sync the workflow;
+  :Notify the originating requester\nthat the supplier acknowledged the order;
+  |Supplier|
+  :Open the Delivery list;
+  stop
+endif
+@enduml

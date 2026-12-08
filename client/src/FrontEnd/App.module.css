@@ -1,0 +1,31 @@
+.contentRoot :global(h3.ant-typography) {
+  margin-bottom: 0 !important;
+  font-weight: 700;
+  letter-spacing: 0.1px;
+  color: #0f172a;
+}
+
+.contentRoot:not(.chatbotContentRoot) > :global(*) {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+}
+
+.chatbotContentRoot {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.moduleSwitcherButton {
+  width: 40px;
+  height: 40px;
+  color: #334155;
+  font-size: 20px;
+}
+
+.moduleSwitcherButton:hover {
+  color: #2563eb !important;
+  background: #eff6ff !important;
+}

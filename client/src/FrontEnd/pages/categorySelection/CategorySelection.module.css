@@ -1,0 +1,117 @@
+.wrap {
+  --accent: #8b5cf6;
+  --accentRgb: 139, 92, 246;
+  --accentSoft: rgba(var(--accentRgb), 0.16);
+  --accentSofter: rgba(var(--accentRgb), 0.08);
+  width: 100%;
+  max-width: none;
+}
+
+.pageHeading {
+  font-size: 1.125rem;
+  margin: 0;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.grid {
+  margin-inline: 0 !important;
+  width: 100%;
+}
+
+.grid :global(.ant-col) {
+  display: flex;
+}
+
+.grid .tile {
+  width: 100%;
+}
+
+.tile {
+  border-radius: 16px !important;
+  border: 1px solid rgba(var(--accentRgb), 0.12) !important;
+  transition:
+    transform 200ms ease,
+    box-shadow 200ms ease,
+    border-color 200ms ease !important;
+  cursor: pointer;
+  outline: none;
+}
+
+.tile:hover,
+.tile:focus-visible {
+  border-color: rgba(var(--accentRgb), 0.35) !important;
+  box-shadow: 0 8px 28px rgba(var(--accentRgb), 0.12);
+}
+
+.tile:hover {
+  transform: translateY(-2px);
+}
+
+.tile:focus-visible {
+  box-shadow: 0 0 0 2px var(--accentSoft);
+}
+
+.tile :global(.ant-card-body) {
+  padding: 28px 20px !important;
+}
+
+.tileInner {
+  text-align: center;
+}
+
+.iconWrap {
+  width: 72px;
+  height: 72px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    145deg,
+    var(--accentSofter) 0%,
+    var(--accentSoft) 100%
+  );
+  border: 1px solid rgba(var(--accentRgb), 0.12);
+}
+
+.tileIcon {
+  font-size: 34px;
+  color: var(--accent);
+}
+
+.tileTextBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.tileTitle {
+  font-size: 1.05rem;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.tileAction {
+  font-size: 0.875rem;
+}
+
+.tileChevron {
+  font-size: 11px;
+  color: var(--accent);
+  transition: transform 200ms ease;
+}
+
+.tile:hover .tileChevron {
+  transform: translateX(3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tile,
+  .tileChevron {
+    transition: none;
+  }
+
+  .tile:hover {
+    transform: none;
+  }
+}

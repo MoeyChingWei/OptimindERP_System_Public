@@ -1,0 +1,100 @@
+@startuml
+title System Architecture Diagram
+
+' Requests and shared infrastructure are deliberately consolidated to keep
+' the module-level view readable.
+left to right direction
+skinparam componentStyle rectangle
+skinparam linetype ortho
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam defaultTextAlignment center
+skinparam packageStyle rectangle
+skinparam ArrowColor #4B5563
+skinparam component {
+  BackgroundColor #F8FAFC
+  BorderColor #475569
+}
+skinparam node {
+  BackgroundColor #FFFFFF
+  BorderColor #475569
+}
+skinparam database {
+  BackgroundColor #ECFDF5
+  BorderColor #059669
+}
+
+actor "Authenticated User" as User
+actor "Administrator" as Admin
+
+node "Web Browser" {
+  component "React SPA\nApp Router + session" as SPA
+  component "Feature Pages\nOverview | Purchasing | Supplier | Budget | Finance | Settings" as Pages
+  component "Shared API Clients\nworkflow sync + role guards" as Clients
+
+  SPA --> Pages
+  Pages --> Clients
+}
+
+node "Express API :4000" {
+  component "API Router + middleware\nHTTPS /api/*\nCORS | JSON | authentication | audit" as Router
+
+  package "Identity and shared" {
+    component "Auth / Profile\n/api/login, /api/profile" as Auth
+    component "Notifications / Feedback\n/api/notifications, /api/feedback" as Shared
+    component "Admin / Audit / Export / Backup" as AdminApi
+  }
+  package "Business APIs" {
+    component "Workflow snapshot API\n/api/workflow/:store" as Workflow
+    component "Purchasing + Inventory\n/api/purchasing/*" as PurchaseApi
+    component "Supplier Finance / Tax\n/api/supplier-finance/*\n/api/supplier-tax/*" as FinanceApi
+    component "Budget API\n/api/budget/*\n/api/department-budget/*" as BudgetApi
+  }
+  package "AI and integrations" {
+    component "Chatbot / Agents / Sources" as AiApi
+    component "Gmail OAuth and email" as GmailApi
+    component "Notification Service" as Notify
+    component "Budget Prediction Service" as Predict
+  }
+
+  component "Shared persistence and file access\nAll API modules use this shared layer" as DataAccess
+  component "Prisma Client" as Prisma
+
+  Router --> Auth
+  Router --> Shared
+  Router --> AdminApi
+  Router --> Workflow
+  Router --> PurchaseApi
+  Router --> FinanceApi
+  Router --> BudgetApi
+  Router --> AiApi
+  Router --> GmailApi
+
+  DataAccess --> Prisma
+  Workflow --> Notify
+  Shared --> Notify
+  BudgetApi --> Notify
+  FinanceApi --> Notify
+  BudgetApi --> Predict
+  Notify --> GmailApi
+}
+
+database "PostgreSQL" as DB
+folder "uploads/\navatars, inventory, chat files and backups" as Uploads
+cloud "Gmail / SMTP" as Mail
+cloud "AI Provider" as AI
+
+User --> SPA
+Admin --> SPA
+Clients --> Router
+Prisma --> DB : SQL
+DataAccess --> Uploads : files
+GmailApi --> Mail
+AiApi --> AI
+
+note right of DataAccess
+Auth, workflow, purchasing, supplier finance,
+budget and AI modules access PostgreSQL and
+uploads through the shared persistence layer.
+end note
+@enduml

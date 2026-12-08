@@ -1,0 +1,63 @@
+{
+  "title": "Dashboard Overview",
+  "welcome": "Welcome back, {{name}}!",
+  "cards": {
+    "pendingApprovals": "Pending Approvals",
+    "purchaseRequests": "Purchase Requests",
+    "purchaseOrders": "Purchase Orders",
+    "monthlySpending": "Monthly Spending"
+  },
+  "charts": {
+    "purchasingTrend": "Purchasing Trend",
+    "spendingByCategory": "Spending by Category"
+  },
+  "quickActions": {
+    "title": "Quick Actions",
+    "createPurchaseRequest": "Create Purchase Request",
+    "trackingItems": "Tracking Items",
+    "approveRequests": "Approve Requests",
+    "createPurchaseOrder": "Create Purchase Order",
+    "viewPurchaseOrders": "View Purchase Orders"
+  },
+  "recentActivity": {
+    "title": "Recent Activity",
+    "noNewActivity": "No new activity"
+  },
+  "overview": {
+    "workspaceOverview": "Workspace Overview",
+    "actionCentre": "Action Centre",
+    "notifications": "Notifications",
+    "unreadUpdates_one": "{{count}} unread update",
+    "unreadUpdates_other": "{{count}} unread updates",
+    "openWorkspace": "Open workspace",
+    "operationsSnapshot": "Operations snapshot",
+    "liveWorkload": "Live workload",
+    "keepWorkFlowing": "Keep work flowing",
+    "workFlowingHint": "Prioritise the items that need a decision or follow-up today.",
+    "allClear": "All clear",
+    "actionRequired": "Action required",
+    "startTask": "Start a task",
+    "roles": {
+      "employee": "My Work", "manager": "Department Manager Overview", "departmentExecutive": "Department Executive Overview", "finance": "Treasury Control Centre", "payment": "Payment Operations"
+    },
+    "roleSubtitles": {
+      "employee": "Your requests, purchase orders and tracked items in one place.", "management": "Monitor department purchasing, budget usage and work waiting for action.", "finance": "Review invoice approvals, budget submissions and financial exceptions.", "payment": "Prioritise upcoming, overdue and completed supplier payments."
+    },
+    "quickActions": {
+      "departmentBudget": "Department budget", "supplierInvoiceApproval": "Supplier invoice approval", "paymentProcessing": "Payment processing", "budgetAdjustment": "Budget adjustment", "submitNextMonthBudget": "Submit next month budget", "budgetControlCentre": "Budget control centre"
+    },
+    "financeQueue": {
+      "invoiceApprovals": "Invoice approvals", "invoiceApprovalsHint": "Supplier invoices waiting for review", "nextMonthBudgetApprovals": "Next-month budget approvals", "nextMonthBudgetApprovalsHint": "Department budgets waiting for review"
+    },
+    "paymentQueue": { "readyForPayment": "Ready for payment", "readyForPaymentHint": "Supplier payments in queue" },
+    "emptyQueue": "No {{label}} waiting",
+    "draftNeedsAttention_one": "{{count}} draft request needs your attention",
+    "draftNeedsAttention_other": "{{count}} draft requests need your attention",
+    "noUnfinishedDrafts": "No unfinished drafts — you are all caught up",
+    "workflowItemsWaiting_one": "{{count}} workflow item waiting for action",
+    "workflowItemsWaiting_other": "{{count}} workflow items waiting for action",
+    "noWorkflowItemsWaiting": "No workflow items waiting for action"
+  },
+  "userGuide": "User Guide",
+  "journey": { "title": "My request journey", "progress": "Request progress", "description": "A clear view of every request you have started.", "keepMoving": "Keep requests moving by completing drafts and checking status updates.", "complete": "{{count}}% complete" }
+}

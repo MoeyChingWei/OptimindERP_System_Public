@@ -1,0 +1,128 @@
+@startuml
+title Use Case Diagram - OptiMind Portal
+top to bottom direction
+
+' A system use-case overview. Detailed workflow steps are documented in the
+' activity diagrams, so this view remains readable at report-page size.
+skinparam shadowing false
+skinparam packageStyle rectangle
+skinparam usecase {
+  BackgroundColor #F8FAFC
+  BorderColor #475569
+}
+skinparam rectangle {
+  BorderColor #475569
+}
+skinparam ArrowColor #4B5563
+
+actor "All Authenticated\nUsers" as User
+actor Employee
+actor "Department\nExecutive" as Executive
+actor Manager
+actor "Treasury / Finance\nOfficer" as FinanceOfficer
+actor "Payment\nTeam" as PaymentTeam
+actor Supplier
+actor Admin
+
+rectangle "OptiMind Portal" {
+  package "Common Access and Collaboration" {
+    usecase "Authenticate\nLogin / Reset Password" as Auth
+    usecase "View Role-Scoped\nOverview" as Overview
+    usecase "Manage\nOwn Profile" as Profile
+    usecase "Manage Notifications\nand Feedback" as Collaboration
+    usecase "Use AI\nAssistant" as AI
+
+    Auth -[hidden]down-> Overview
+    Overview -[hidden]down-> Profile
+    Profile -[hidden]down-> Collaboration
+    Collaboration -[hidden]down-> AI
+  }
+
+  package "Procurement and Supplier Fulfilment" {
+    usecase "Manage Purchase\nRequests" as PR
+    usecase "Review Purchase\nRequests" as ReviewPR
+    usecase "Create / Review\nPurchase Orders" as PO
+    usecase "Approve Purchase\nOrders" as ApprovePO
+    usecase "Verify GRN / Report\nDiscrepancy" as GRN
+    usecase "Fulfil Supplier Orders\nAcknowledge and deliver" as Fulfilment
+    usecase "Submit Supplier\nInvoice" as Invoice
+    usecase "Manage Supplier Inventory,\nTax and Bank Details" as SupplierData
+
+    PR -[hidden]down-> ReviewPR
+    ReviewPR -[hidden]down-> PO
+    PO -[hidden]down-> ApprovePO
+    ApprovePO -[hidden]down-> GRN
+    GRN -[hidden]down-> Fulfilment
+    Fulfilment -[hidden]down-> Invoice
+    Invoice -[hidden]down-> SupplierData
+  }
+
+  package "Budget, Finance and Administration" {
+    usecase "View Budget\nand Forecast" as Forecast
+    usecase "Submit Budget\nProposal" as BudgetSubmit
+    usecase "Approve Budget\nAdjustment" as BudgetApprove
+    usecase "Approve Supplier\nInvoice" as InvoiceApproval
+    usecase "Process Supplier\nPayment" as Payment
+    usecase "Manage Users\nand Roles" as Users
+    usecase "Manage Purchasing\nLookups" as Lookups
+    usecase "Review Audit,\nExport and Backup" as Operations
+
+    Forecast -[hidden]down-> BudgetSubmit
+    BudgetSubmit -[hidden]down-> BudgetApprove
+    BudgetApprove -[hidden]down-> InvoiceApproval
+    InvoiceApproval -[hidden]down-> Payment
+    Payment -[hidden]down-> Users
+    Users -[hidden]down-> Lookups
+    Lookups -[hidden]down-> Operations
+  }
+}
+
+' Common access available to all signed-in roles.
+User --> Auth
+User --> Overview
+User --> Profile
+User --> Collaboration
+User --> AI
+
+' Role-specific responsibilities.
+Employee --> PR
+Employee --> GRN
+
+Executive --> ReviewPR
+Executive --> PO
+Executive --> BudgetSubmit
+
+Manager --> ReviewPR
+Manager --> ApprovePO
+Manager --> BudgetSubmit
+
+FinanceOfficer --> Forecast
+FinanceOfficer --> BudgetApprove
+FinanceOfficer --> InvoiceApproval
+
+PaymentTeam --> Forecast
+PaymentTeam --> Payment
+
+Supplier -left-> Fulfilment
+Supplier -left-> Invoice
+Supplier -left-> SupplierData
+
+Admin --> Users
+Admin --> Lookups
+Admin --> Operations
+Admin --> ApprovePO
+Admin --> BudgetApprove
+Admin --> InvoiceApproval
+Admin --> Payment
+
+note bottom of Overview
+Finance pages are visible to Admin, Treasury / Finance Officer,
+or Payment Team users in the Finance / FIN department.
+Manager Overview hides statistic cards.
+end note
+
+legend bottom
+  Solid line = role can perform the use case.
+  All Authenticated Users represents the shared functions of every role.
+endlegend
+@enduml

@@ -1,0 +1,23 @@
+@startuml
+title Activity 16 - Supplier Payment Processing
+
+|Payment Team|
+start
+:Receive payment notification;
+:Open pending payment;
+:Review invoice and supplier bank details;
+:Select payment method;
+:Enter payment date and transaction reference;
+:Upload payment proof;
+:Add remarks if needed;
+:Confirm payment;
+
+|System|
+:Mark payment as paid;
+:Save payment details and proof;
+:Notify supplier that payment is complete;
+
+|Payment Team|
+:See payment confirmation;
+stop
+@enduml

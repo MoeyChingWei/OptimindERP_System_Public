@@ -1,0 +1,22 @@
+@startuml
+title Activity 23 - Category Management
+
+|User|
+start
+:Open Settings > Category Management;
+:Choose Payment Terms, Item Categories,
+Units of Measurement, Departments or Roles;
+
+|System|
+:Show built-in and added values;
+
+|User|
+:Add a new value or remove an added value;
+
+|System|
+:Update the list or show a validation message;
+
+|User|
+:View the updated list;
+stop
+@enduml

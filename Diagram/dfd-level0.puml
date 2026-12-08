@@ -1,0 +1,87 @@
+@startuml
+title Data Flow Diagram (Level 0) - Current ERP Scope
+left to right direction
+
+actor Employee
+actor "Department Executive" as Executive
+actor Manager
+actor "Treasury / Finance Officer" as Finance
+actor "Payment Team" as Payment
+actor Supplier
+actor Admin
+actor Requester
+actor "Authenticated Internal User" as User
+
+rectangle "P1 Identity and RBAC" as P1
+rectangle "P2 Purchase Request and PO Workflow" as P2
+rectangle "P3 Supplier Fulfillment" as P3
+rectangle "P4 Supplier Finance" as P4
+rectangle "P5 Budget Management, Forecast and Approval" as P5
+rectangle "P6 Notifications and Email" as P6
+rectangle "P7 Feedback and AI" as P7
+rectangle "P8 Administration and Export" as P8
+
+database "D1 Users / Departments / Lookup Lists" as D1
+database "D2 Workflow Snapshot Stores" as D2
+database "D3 Supplier Inventory / Tax / Bank" as D3
+database "D4 Invoice / Payment Stores" as D4
+database "D5 Budgets / Predictions / Events / Adjustments" as D5
+database "D6 Notification / Feedback / Audit Records" as D6
+database "D7 Chat Sessions / Sources" as D7
+database "D8 Backup History / Backup Files" as D8
+cloud "Gmail OAuth + SMTP/API" as Mail
+cloud "DeepSeek AI Provider" as AI
+
+Employee --> P1 : login, profile
+Executive --> P1 : login, profile
+Manager --> P1 : login, profile
+Finance --> P1 : login, profile
+Payment --> P1 : login, profile
+Supplier --> P1 : login, profile
+Admin --> P1 : login, profile
+P1 --> D1 : users, roles, departments, reset codes
+P1 --> Mail : password-reset email
+
+Employee --> P2 : create and submit PR
+Executive --> P2 : review PR, create PO
+Manager --> P2 : approve PO
+Admin --> P2 : oversight
+P2 <--> D2 : PR, PO records and status payloads
+P2 <--> P5 : budget reservation / release\nrequest and result
+P2 --> P6 : workflow notifications
+
+Supplier --> P3 : acknowledgement, delivery, inventory
+Requester --> P3 : GRN verification
+P3 <--> D2 : ack, delivery, GRN records
+P3 <--> D3 : supplier inventory
+P3 --> P6 : fulfilment alerts
+
+Supplier --> P4 : invoice submission
+Finance --> P4 : invoice approval/rejection
+Payment --> P4 : payment processing
+P4 <--> D4 : protected invoice/payment records
+P4 <--> D3 : supplier bank and tax data
+P4 --> P6 : finance notifications
+
+Executive --> P5 : forecast context and proposal
+Manager --> P5 : forecast context and proposal
+Finance --> P5 : budget approval
+Admin --> P5 : budget administration
+P5 <--> D5 : budgets, predictions, upcoming events, adjustments
+P5 --> P6 : budget notifications
+
+User --> P7 : feedback and AI question
+Admin --> P7 : feedback review
+P7 <--> D6 : feedback records
+P7 <--> D7 : chat, source files and chunks
+P7 --> AI : prompt/document context
+AI --> P7 : response
+
+Admin --> P8 : users, lookups, audit, export, backup
+P8 <--> D1 : user and lookup changes
+P8 <--> D6 : audit logs
+P8 <--> D8 : database, file and full backups
+
+P6 <--> D6 : create/read/update notifications
+P6 --> Mail : workflow, finance, budget\nand feedback emails
+@enduml

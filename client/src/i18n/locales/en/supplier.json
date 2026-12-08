@@ -1,0 +1,500 @@
+{
+  "moduleTitle": "Supplier Overview",
+  "userGuide": "User Guide",
+  "notifications": {
+    "title": "Notifications",
+    "hint": "Latest supplier-side updates and activity.",
+    "latest": "Latest ({{count}})",
+    "history": "History ({{count}})",
+    "markAllRead": "Mark all read",
+    "deleteAll": "Delete all",
+    "deleteAllConfirm": "Delete all history notifications?",
+    "deleteOneConfirm": "Delete this notification?",
+    "type": {
+      "success": "success",
+      "warning": "warning",
+      "info": "info"
+    },
+    "messages": {
+      "noNotifications": "No notifications right now.",
+      "noHistory": "No notification history.",
+      "deleted": "Notification deleted",
+      "historyDeleted": "History notifications deleted"
+    }
+  },
+  "statusCards": {
+    "pendingOrderAcknowledge": "Pending Order Acknowledge",
+    "pendingDelivery": "Pending Delivery",
+    "pendingGrn": "Pending GRN",
+    "discrepancy": "Discrepancy",
+    "received": "Received"
+  },
+  "modules": {
+    "orderAcknowledge": {
+      "title": "Order Acknowledge",
+      "hint": "Review and acknowledge incoming purchase orders"
+    },
+    "delivery": {
+      "title": "Delivery",
+      "hint": "Manage delivery progress and submitted shipment updates"
+    },
+    "grn": {
+      "title": "GRN",
+      "hint": "Track goods received note status from purchasing"
+    },
+    "inventory": {
+      "title": "Inventory",
+      "hint": "Manage your available stock and reorder levels"
+    },
+    "invoice": {
+      "title": "Supplier Invoice",
+      "hint": "Create and manage supplier invoices"
+    },
+    "payment": {
+      "title": "Supplier Payment",
+      "hint": "View payment processing status and payment history"
+    }
+  },
+  "invoice": {
+    "title": "Supplier Invoice",
+    "empty": "No supplier invoices yet.",
+    "actions": {
+      "back": "Back",
+      "view": "View",
+      "submit": "Submit invoice",
+      "resubmit": "Resubmit invoice"
+    },
+    "status": { "draft": "Draft", "submitted": "Submitted", "approved": "Approved", "rejected": "Rejected" },
+    "labels": { "pending": "Pending invoice" },
+    "tabs": { "pending": "Pending approval ({{count}})", "draft": "Draft ({{count}})", "approved": "Approved ({{count}})", "rejected": "Rejected ({{count}})" },
+    "fields": {
+      "invoiceNumber": "Invoice number",
+      "invoiceDate": "Invoice date",
+      "poNumber": "PO number",
+      "grnNumber": "GRN / delivery number",
+      "sourcePr": "PR number",
+      "supplier": "Supplier",
+      "paymentTerms": "Payment terms",
+      "subtotal": "Subtotal",
+      "taxTotal": "Tax total",
+      "grandTotal": "Grand total",
+      "status": "Status",
+      "attachment": "Invoice attachment"
+    },
+    "detail": {
+      "title": "Supplier Invoice Details",
+      "information": "Invoice information",
+      "rejectionTitle": "Finance review",
+      "noRejectionReason": "No reason provided.",
+      "items": "Invoice items",
+      "itemsHint": "Review the received items and enter the supplier invoice details before submitting.",
+      "submitInformation": "Submit invoice"
+    },
+    "validation": {
+      "invoiceNumberRequired": "Enter the invoice number",
+      "invoiceDateRequired": "Enter the invoice date"
+    },
+    "messages": {
+      "submitted": "Supplier invoice submitted.",
+      "notFound": "Supplier invoice not found."
+    }
+  },
+  "payment": {
+    "title": "Supplier Payment",
+    "empty": "No payment records found.",
+    "accessRequired": "Supplier access is required.",
+    "searchPlaceholder": "Search payment, invoice or PO...",
+    "status": {
+      "pending": "Pending Payment",
+      "processing": "Processing",
+      "paid": "Completed",
+      "failed": "Failed"
+    },
+    "fields": {
+      "paymentNumber": "Payment Number",
+      "invoiceNumber": "Invoice Number",
+      "amount": "Amount",
+      "status": "Status",
+      "action": "View",
+      "paymentTerms": "Payment Terms"
+    },
+    "actions": {
+      "view": "View details",
+      "back": "Back"
+    },
+    "tabs": {
+      "pending": "Pending ({{count}})",
+      "completed": "Completed ({{count}})"
+    },
+    "summary": {
+      "pendingCount": "Pending Payment",
+      "pendingAmount": "Pending Amount",
+      "completedCount": "Completed Payments",
+      "completedAmount": "Completed Amount"
+    },
+    "details": {
+      "title": "Payment Details",
+      "currentStatus": "Current status",
+      "invoiceDate": "Invoice Date",
+      "paidDate": "Paid Date",
+      "method": "Payment Method",
+      "reference": "Transaction Reference",
+      "processedBy": "Processed By",
+      "remarks": "Remarks",
+      "history": "Payment History",
+      "proof": "Payment Proof",
+      "viewProof": "View proof",
+      "downloadProof": "Download"
+    }
+  },
+  "orderAcknowledgement": {
+    "title": "Order Acknowledgement",
+    "list": {
+      "table": {
+        "orderNo": "Order No",
+        "status": "Status",
+        "supplier": "Supplier",
+        "items": "Items",
+        "total": "Total",
+        "action": "Action"
+      },
+      "filter": {
+        "filterByDate": "Filter by date",
+        "searchPlaceholder": "Search order no, supplier, item..."
+      },
+      "summary": "{{count}} acknowledgement record(s)",
+      "status": {
+        "pendingOrderAcknowledge": "Pending Order Acknowledge",
+        "approved": "Approved",
+        "rejected": "Rejected"
+      },
+      "actions": {
+        "view": "View",
+        "approve": "Approve",
+        "reject": "Reject",
+        "back": "Back"
+      },
+      "messages": {
+        "acknowledged": "{{poNumber}} acknowledged.",
+        "rejected": "{{poNumber}} rejected.",
+        "noAcknowledgements": "No order acknowledgements found."
+      }
+    },
+    "detail": {
+      "title": "Order Acknowledgement Details",
+      "summary": {
+        "orderNumber": "Order Number",
+        "createdDate": "Created Date",
+        "items": "Items",
+        "total": "Total"
+      },
+      "info": {
+        "title": "Acknowledgement Overview",
+        "sourcePr": "Source PR",
+        "purchaseRequester": "Purchase Requester",
+        "createdBy": "Created By",
+        "supplier": "Supplier",
+        "supplierEmail": "Supplier Email",
+        "department": "Department",
+        "paymentTerms": "Payment terms",
+        "currentStatus": "Current Status",
+        "companyAddress": "Company Address",
+        "rejectedBy": "Rejected By",
+        "rejectDescription": "Reject Description"
+      },
+      "items": {
+        "title": "Order Items",
+        "description": "Review the purchase order items before approving or rejecting this order acknowledgement.",
+        "item": "Item {{index}}",
+        "fields": {
+          "description": "Description",
+          "quantity": "Quantity",
+          "unit": "Unit",
+          "unitPrice": "Unit Price",
+          "lineTotal": "Line Total",
+          "assignedSupplier": "Assigned Supplier",
+          "supplierEmail": "Supplier Email",
+          "noDescription": "No description provided",
+          "noSupplier": "No supplier selected"
+        }
+      },
+      "actions": {
+        "approve": "Approve",
+        "reject": "Reject",
+        "back": "Back"
+      },
+      "status": {
+        "pendingOrderAcknowledge": "Pending Order Acknowledgement",
+        "approved": "Approved",
+        "rejected": "Rejected"
+      },
+      "messages": {
+        "notFound": "Order acknowledgement details not found."
+      },
+      "modal": {
+        "rejectTitle": "Reject Order Acknowledgement",
+        "rejectLabel": "this order"
+      }
+    }
+  },
+  "delivery": {
+    "title": "Delivery",
+    "list": {
+      "table": {
+        "orderNo": "Order No",
+        "status": "Status",
+        "supplier": "Supplier",
+        "items": "Items",
+        "total": "Total",
+        "action": "Action"
+      },
+      "filter": {
+        "filterByDate": "Filter by date",
+        "searchPlaceholder": "Search order no, supplier, item..."
+      },
+      "summary": "{{count}} delivery record(s)",
+      "status": {
+        "pendingDelivery": "Pending Delivery",
+        "delivered": "Delivered"
+      },
+      "actions": {
+        "view": "View",
+        "deliver": "Deliver",
+        "back": "Back"
+      },
+      "messages": {
+        "delivered": "{{deliveryNo}} marked as delivered.",
+        "noDeliveryRecords": "No delivery records found."
+      }
+    },
+    "detail": {
+      "title": "Delivery Details",
+      "summary": {
+        "orderNumber": "Order Number (Delivery No)",
+        "createdDate": "Created Date",
+        "items": "Items",
+        "total": "Total"
+      },
+      "info": {
+        "title": "Delivery Overview",
+        "sourcePr": "Source PR",
+        "originalOrderNo": "Original Order Number",
+        "purchaseRequester": "Purchase Requester",
+        "createdBy": "Created By",
+        "supplier": "Supplier",
+        "supplierEmail": "Supplier Email",
+        "department": "Department",
+        "currentStatus": "Current Status",
+        "companyAddress": "Company Address"
+      },
+      "items": {
+        "title": "Delivery Items",
+        "description": "Review this order delivery and mark it as delivered once shipment is completed."
+      },
+      "actions": {
+        "deliver": "Deliver",
+        "back": "Back"
+      },
+      "status": {
+        "pendingDelivery": "Pending Delivery",
+        "delivered": "Delivered"
+      },
+      "messages": {
+        "notFound": "Delivery details not found."
+      }
+    }
+  },
+  "grnStatus": {
+    "title": "GRN Status",
+    "list": {
+      "table": {
+        "orderNo": "Order No",
+        "status": "Status",
+        "supplier": "Supplier",
+        "items": "Items",
+        "reason": "Reason"
+      },
+      "filter": {
+        "filterByDate": "Filter by date",
+        "searchPlaceholder": "Search order no, supplier, item..."
+      },
+      "summary": "{{count}} GRN record(s)",
+      "status": {
+        "pendingGrn": "Pending GRN",
+        "received": "Received",
+        "discrepancy": "Discrepancy",
+        "redeliveryInProgress": "Redelivery in progress",
+        "resolvedAfterRedelivery": "Resolved after redelivery"
+      },
+      "actions": {
+        "view": "View",
+        "back": "Back"
+      },
+      "messages": {
+        "noGrnRecords": "No GRN records found."
+      }
+    },
+    "detail": {
+      "title": "GRN Details",
+      "summary": {
+        "orderNumber": "Order Number",
+        "createdDate": "Created Date",
+        "items": "Items",
+        "total": "Total"
+      },
+      "info": {
+        "title": "GRN Overview",
+        "sourcePr": "Source PR",
+        "purchaseRequester": "Purchase Requester",
+        "createdBy": "Created By",
+        "supplier": "Supplier",
+        "supplierEmail": "Supplier Email",
+        "department": "Department",
+        "currentStatus": "Current Status",
+        "companyAddress": "Company Address",
+        "discrepancyReason": "Discrepancy Reason"
+      },
+      "items": {
+        "title": "GRN Items",
+        "description": "Review the delivered order details and goods received note information."
+      },
+      "actions": {
+        "createNewDelivery": "Create New Delivery",
+        "back": "Back"
+      },
+      "status": {
+        "pendingGrn": "Pending GRN",
+        "received": "Received",
+        "discrepancy": "Discrepancy",
+        "redeliveryInProgress": "Redelivery in progress",
+        "resolvedAfterRedelivery": "Resolved after redelivery"
+      },
+      "messages": {
+        "notFound": "GRN details not found."
+      }
+    },
+    "createDelivery": {
+      "title": "Create New Delivery",
+      "summary": {
+        "orderNumber": "Order Number (Delivery No)",
+        "sourcePr": "Source PR",
+        "items": "Items",
+        "total": "Total"
+      },
+      "info": {
+        "title": "GRN Overview",
+        "sourcePr": "Source PR",
+        "originalOrderNo": "Original Order Number",
+        "purchaseRequester": "Purchase Requester",
+        "supplier": "Supplier",
+        "supplierEmail": "Supplier Email",
+        "department": "Department",
+        "companyAddress": "Company Address",
+        "discrepancyReason": "Discrepancy Reason"
+      },
+      "items": {
+        "title": "Item Detail (Supplier Fill)",
+        "description": "Update item details and submit to create a new Pending Delivery record.",
+        "item": "Item {{index}}",
+        "fields": {
+          "description": "Description",
+          "quantity": "Quantity",
+          "unit": "Unit",
+          "unitPrice": "Unit Price ({{currency}})"
+        },
+        "validation": {
+          "descriptionRequired": "Description is required",
+          "quantityRequired": "Quantity is required",
+          "unitRequired": "Unit is required",
+          "unitPriceRequired": "Unit price is required"
+        }
+      },
+      "actions": {
+        "submitNewDelivery": "Submit New Delivery",
+        "back": "Back"
+      },
+      "status": {
+        "pendingDelivery": "Pending Delivery"
+      },
+      "messages": {
+        "created": "{{deliveryNo}} created with Pending Delivery status.",
+        "notFound": "GRN detail not found.",
+        "onlyFromDiscrepancy": "New delivery can only be created from discrepancy records.",
+        "redeliveryAlreadyCreated": "A redelivery has already been created for this discrepancy."
+      }
+    }
+  },
+  "inventory": {
+    "back": "Supplier Overview",
+    "title": "My Inventory",
+    "description": "Track stock available for incoming orders and deliveries.",
+    "add": "Add inventory item",
+    "edit": "Edit inventory item",
+    "saveChanges": "Save changes",
+    "itemImage": "Item image",
+    "uploadImage": "Upload image",
+    "removeImage": "Remove image",
+    "imageFormats": "PNG, JPG or WebP",
+    "itemPreview": "Item preview",
+    "itemName": "Item name",
+    "itemNamePlaceholder": "Product or material name",
+    "category": "Category",
+    "categoryPlaceholder": "Select category",
+    "unit": "Unit",
+    "quantity": "Quantity",
+    "reorderLevel": "Reorder level",
+    "unitPrice": "Unit price",
+    "totalValue": "Total value",
+    "available": "Available",
+    "reserved": "Reserved",
+    "status": "Status",
+    "actions": "Actions",
+    "items": "Items",
+    "unitsOnHand": "Units on hand",
+    "inventoryValue": "Inventory value",
+    "lowStockItems": "Low stock items",
+    "searchPlaceholder": "Search item or category",
+    "allStatuses": "All statuses",
+    "healthy": "Healthy",
+    "inStock": "In stock",
+    "lowStock": "Low stock",
+    "outOfStock": "Out of stock",
+    "noMatching": "No matching inventory items",
+    "noItems": "No inventory items yet",
+    "enterItemName": "Enter an item name",
+    "selectCategory": "Select a category",
+    "deleteTitle": "Delete {{itemName}}?",
+    "deleteDescription": "This inventory record will be removed from your supplier stock list.",
+    "deleted": "Inventory item deleted",
+    "added": "Inventory item added",
+    "updated": "Inventory item updated",
+    "saveError": "Inventory could not be saved",
+    "deleteError": "Inventory item could not be deleted"
+  },
+  "overview": {
+    "workspace": "Supplier Workspace",
+    "welcome": "Welcome back, {{name}}",
+    "subtitle": "Manage purchase orders, deliveries, goods received notes, invoices and payments in one place.",
+    "role": "Supplier",
+    "notifications": "Notifications",
+    "unreadUpdates_one": "{{count}} unread update",
+    "unreadUpdates_other": "{{count}} unread updates",
+    "viewNotifications": "View notifications"
+  },
+  "common": {
+    "back": "Back",
+    "view": "View",
+    "approve": "Approve",
+    "reject": "Reject",
+    "deliver": "Deliver",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "save": "Save",
+    "submit": "Submit",
+    "loading": "Loading...",
+    "noData": "No data",
+    "actions": "Action",
+    "status": "Status",
+    "uncategorized": "Uncategorized"
+  }
+}

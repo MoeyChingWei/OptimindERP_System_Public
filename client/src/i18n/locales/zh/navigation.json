@@ -1,0 +1,21 @@
+{
+  "sidebar": {
+    "overview": "概览",
+    "purchasing": "采购管理",
+    "budgetManagement": "预算管理",
+    "userAccess": "用户权限",
+    "supplierOverview": "供应商概览",
+    "trackingItem": "物品跟踪",
+    "chatbot": "AI助手",
+    "aiAgents": "专业AI顾问",
+    "settings": "设置",
+    "otherModules": "其他模块",
+    "expandMenu": "展开菜单",
+    "collapseMenu": "收起菜单"
+  },
+  "breadcrumb": {
+    "home": "首页",
+    "back": "返回",
+    "details": "详情"
+  }
+}

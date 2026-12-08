@@ -1,0 +1,464 @@
+{
+  "moduleTitle": "供应商概览",
+  "userGuide": "\u7528\u6237\u6307\u5357",
+  "notifications": {
+    "title": "通知",
+    "hint": "最新的供应商端更新和活动。",
+    "latest": "最新（{{count}}）",
+    "history": "历史（{{count}}）",
+    "markAllRead": "全部标记为已读",
+    "deleteAll": "全部删除",
+    "deleteAllConfirm": "删除所有历史通知？",
+    "deleteOneConfirm": "删除此通知？",
+    "type": {
+      "success": "成功",
+      "warning": "警告",
+      "info": "信息"
+    },
+    "messages": {
+      "noNotifications": "目前没有通知。",
+      "noHistory": "没有通知历史。",
+      "deleted": "通知已删除",
+      "historyDeleted": "历史通知已删除"
+    }
+  },
+  "statusCards": {
+    "pendingOrderAcknowledge": "待确认订单",
+    "pendingDelivery": "待交付",
+    "pendingGrn": "待收货",
+    "discrepancy": "差异",
+    "received": "已收货"
+  },
+  "modules": {
+    "orderAcknowledge": {
+      "title": "订单确认",
+      "hint": "审查并确认收到的采购订单"
+    },
+    "delivery": {
+      "title": "交付",
+      "hint": "管理交付进度和已提交的发货更新"
+    },
+    "grn": {
+      "title": "收货单",
+      "hint": "从采购部门跟踪收货单状态"
+    },
+    "inventory": {
+      "title": "库存",
+      "hint": "管理可用库存和补货水平"
+    },
+    "invoice": {
+      "title": "供应商发票",
+      "hint": "创建和管理供应商发票"
+    },
+    "payment": {
+      "title": "供应商付款",
+      "hint": "查看付款处理状态和付款历史"
+    }
+  },
+  "invoice": {
+    "title": "供应商发票",
+    "empty": "目前没有供应商发票。",
+    "actions": {
+      "back": "返回",
+      "view": "查看",
+      "submit": "提交发票",
+      "resubmit": "重新提交发票"
+    },
+    "status": { "draft": "草稿", "submitted": "已提交", "approved": "已批准", "rejected": "已拒绝" },
+    "labels": { "pending": "待填写发票" },
+    "tabs": { "pending": "待审批 ({{count}})", "draft": "草稿 ({{count}})", "approved": "已批准 ({{count}})", "rejected": "已拒绝 ({{count}})" },
+    "fields": {
+      "invoiceNumber": "发票号码",
+      "invoiceDate": "发票日期",
+      "poNumber": "采购订单编号",
+      "grnNumber": "收货单/交付编号",
+      "sourcePr": "采购申请编号",
+      "supplier": "供应商",
+      "paymentTerms": "付款条款",
+      "subtotal": "小计",
+      "taxTotal": "税额合计",
+      "grandTotal": "总金额",
+      "status": "状态",
+      "attachment": "发票附件"
+    },
+    "detail": {
+      "title": "供应商发票详情",
+      "information": "发票信息",
+      "rejectionTitle": "Finance 审核意见",
+      "noRejectionReason": "未提供原因。",
+      "items": "发票物品",
+      "itemsHint": "请确认已收货物品，并填写供应商发票资料后提交。",
+      "submitInformation": "提交发票"
+    },
+    "validation": {
+      "invoiceNumberRequired": "请输入发票号码",
+      "invoiceDateRequired": "请输入发票日期"
+    },
+    "messages": {
+      "submitted": "供应商发票已提交。",
+      "notFound": "找不到供应商发票。"
+    }
+  },
+  "payment": {
+    "title": "供应商付款",
+    "empty": "未找到付款记录。",
+    "accessRequired": "需要供应商访问权限。",
+    "searchPlaceholder": "搜索付款、发票或 PO…",
+    "status": { "pending": "待付款", "processing": "处理中", "paid": "已完成", "failed": "失败" },
+    "fields": { "paymentNumber": "付款编号", "invoiceNumber": "发票编号", "amount": "金额", "status": "状态", "action": "查看", "paymentTerms": "付款条款" },
+    "actions": { "view": "查看详情", "back": "返回" },
+    "tabs": { "pending": "待处理 ({{count}})", "completed": "已完成 ({{count}})" },
+    "summary": { "pendingCount": "待付款", "pendingAmount": "待付款金额", "completedCount": "已完成付款", "completedAmount": "已完成金额" },
+    "details": { "title": "付款详情", "currentStatus": "当前状态", "invoiceDate": "发票日期", "paidDate": "付款日期", "method": "付款方式", "reference": "交易参考编号", "processedBy": "处理人", "remarks": "备注", "history": "付款历史", "proof": "付款证明", "viewProof": "查看证明", "downloadProof": "下载" }
+  },
+  "orderAcknowledgement": {
+    "title": "订单确认",
+    "list": {
+      "table": {
+        "orderNo": "订单编号",
+        "status": "状态",
+        "supplier": "供应商",
+        "items": "物品",
+        "total": "总计",
+        "action": "操作"
+      },
+      "filter": {
+        "filterByDate": "按日期筛选",
+        "searchPlaceholder": "搜索订单编号、供应商、物品..."
+      },
+      "summary": "{{count}} 条确认记录",
+      "status": {
+        "pendingOrderAcknowledge": "待确认订单",
+        "approved": "已批准",
+        "rejected": "已拒绝"
+      },
+      "actions": {
+        "view": "查看",
+        "approve": "批准",
+        "reject": "拒绝",
+        "back": "返回"
+      },
+      "messages": {
+        "acknowledged": "{{poNumber}} 已确认。",
+        "rejected": "{{poNumber}} 已拒绝。",
+        "noAcknowledgements": "未找到订单确认。"
+      }
+    },
+    "detail": {
+      "title": "订单确认详情",
+      "summary": {
+        "orderNumber": "订单编号",
+        "createdDate": "创建日期",
+        "items": "物品",
+        "total": "总计"
+      },
+      "info": {
+        "title": "确认概览",
+        "sourcePr": "来源采购申请",
+        "purchaseRequester": "采购申请人",
+        "createdBy": "创建人",
+        "supplier": "供应商",
+        "supplierEmail": "供应商电子邮件",
+        "department": "部门",
+        "paymentTerms": "付款条款",
+        "currentStatus": "当前状态",
+        "companyAddress": "公司地址",
+        "rejectedBy": "拒绝人",
+        "rejectDescription": "拒绝描述"
+      },
+      "items": {
+        "title": "订单物品",
+        "description": "在批准或拒绝此订单确认之前，请审查采购订单物品。",
+        "item": "物品 {{index}}",
+        "fields": {
+          "description": "描述",
+          "quantity": "数量",
+          "unit": "单位",
+          "unitPrice": "单价",
+          "lineTotal": "行总计",
+          "assignedSupplier": "指定供应商",
+          "supplierEmail": "供应商电子邮件",
+          "noDescription": "未提供描述",
+          "noSupplier": "未选择供应商"
+        }
+      },
+      "actions": {
+        "approve": "批准",
+        "reject": "拒绝",
+        "back": "返回"
+      },
+      "status": {
+        "pendingOrderAcknowledge": "待确认订单",
+        "approved": "已批准",
+        "rejected": "已拒绝"
+      },
+      "messages": {
+        "notFound": "未找到订单确认详情。"
+      },
+      "modal": {
+        "rejectTitle": "拒绝订单确认",
+        "rejectLabel": "此订单"
+      }
+    }
+  },
+  "delivery": {
+    "title": "交付",
+    "list": {
+      "table": {
+        "orderNo": "订单编号",
+        "status": "状态",
+        "supplier": "供应商",
+        "items": "物品",
+        "total": "总计",
+        "action": "操作"
+      },
+      "filter": {
+        "filterByDate": "按日期筛选",
+        "searchPlaceholder": "搜索订单编号、供应商、物品..."
+      },
+      "summary": "{{count}} 条交付记录",
+      "status": {
+        "pendingDelivery": "待交付",
+        "delivered": "已交付"
+      },
+      "actions": {
+        "view": "查看",
+        "deliver": "交付",
+        "back": "返回"
+      },
+      "messages": {
+        "delivered": "{{deliveryNo}} 已标记为已交付。",
+        "noDeliveryRecords": "未找到交付记录。"
+      }
+    },
+    "detail": {
+      "title": "交付详情",
+      "summary": {
+        "orderNumber": "订单编号（交付编号）",
+        "createdDate": "创建日期",
+        "items": "物品",
+        "total": "总计"
+      },
+      "info": {
+        "title": "交付概览",
+        "sourcePr": "来源采购申请",
+        "originalOrderNo": "原始订单编号",
+        "purchaseRequester": "采购申请人",
+        "createdBy": "创建人",
+        "supplier": "供应商",
+        "supplierEmail": "供应商电子邮件",
+        "department": "部门",
+        "currentStatus": "当前状态",
+        "companyAddress": "公司地址"
+      },
+      "items": {
+        "title": "交付物品",
+        "description": "审查此订单交付，并在发货完成后将其标记为已交付。"
+      },
+      "actions": {
+        "deliver": "交付",
+        "back": "返回"
+      },
+      "status": {
+        "pendingDelivery": "待交付",
+        "delivered": "已交付"
+      },
+      "messages": {
+        "notFound": "未找到交付详情。"
+      }
+    }
+  },
+  "grnStatus": {
+    "title": "收货单状态",
+    "list": {
+      "table": {
+        "orderNo": "订单编号",
+        "status": "状态",
+        "supplier": "供应商",
+        "items": "物品",
+        "reason": "原因"
+      },
+      "filter": {
+        "filterByDate": "按日期筛选",
+        "searchPlaceholder": "搜索订单编号、供应商、物品..."
+      },
+      "summary": "{{count}} 条收货单记录",
+      "status": {
+        "pendingGrn": "待收货",
+        "received": "已收货",
+        "discrepancy": "差异",
+        "redeliveryInProgress": "重新交付进行中",
+        "resolvedAfterRedelivery": "重新交付后已解决"
+      },
+      "actions": {
+        "view": "查看",
+        "back": "返回"
+      },
+      "messages": {
+        "noGrnRecords": "未找到收货单记录。"
+      }
+    },
+    "detail": {
+      "title": "收货单详情",
+      "summary": {
+        "orderNumber": "订单编号",
+        "createdDate": "创建日期",
+        "items": "物品",
+        "total": "总计"
+      },
+      "info": {
+        "title": "收货单概览",
+        "sourcePr": "来源采购申请",
+        "purchaseRequester": "采购申请人",
+        "createdBy": "创建人",
+        "supplier": "供应商",
+        "supplierEmail": "供应商电子邮件",
+        "department": "部门",
+        "currentStatus": "当前状态",
+        "companyAddress": "公司地址",
+        "discrepancyReason": "差异原因"
+      },
+      "items": {
+        "title": "收货单物品",
+        "description": "审查已交付的订单详情和收货单信息。"
+      },
+      "actions": {
+        "createNewDelivery": "创建新交付",
+        "back": "返回"
+      },
+      "status": {
+        "pendingGrn": "待收货",
+        "received": "已收货",
+        "discrepancy": "差异",
+        "redeliveryInProgress": "重新交付进行中",
+        "resolvedAfterRedelivery": "重新交付后已解决"
+      },
+      "messages": {
+        "notFound": "未找到收货单详情。"
+      }
+    },
+    "createDelivery": {
+      "title": "创建新交付",
+      "summary": {
+        "orderNumber": "订单编号（交付编号）",
+        "sourcePr": "来源采购申请",
+        "items": "物品",
+        "total": "总计"
+      },
+      "info": {
+        "title": "收货单概览",
+        "sourcePr": "来源采购申请",
+        "originalOrderNo": "原始订单编号",
+        "purchaseRequester": "采购申请人",
+        "supplier": "供应商",
+        "supplierEmail": "供应商电子邮件",
+        "department": "部门",
+        "companyAddress": "公司地址",
+        "discrepancyReason": "差异原因"
+      },
+      "items": {
+        "title": "物品详情（供应商填写）",
+        "description": "更新物品详情并提交以创建新的待交付记录。",
+        "item": "物品 {{index}}",
+        "fields": {
+          "description": "描述",
+          "quantity": "数量",
+          "unit": "单位",
+          "unitPrice": "单价（{{currency}}）"
+        },
+        "validation": {
+          "descriptionRequired": "描述为必填项",
+          "quantityRequired": "数量为必填项",
+          "unitRequired": "单位为必填项",
+          "unitPriceRequired": "单价为必填项"
+        }
+      },
+      "actions": {
+        "submitNewDelivery": "提交新交付",
+        "back": "返回"
+      },
+      "status": {
+        "pendingDelivery": "待交付"
+      },
+      "messages": {
+        "created": "{{deliveryNo}} 已创建为待交付状态。",
+        "notFound": "未找到收货单详情。",
+        "onlyFromDiscrepancy": "只能从差异记录创建新交付。",
+        "redeliveryAlreadyCreated": "此差异已创建重新交付。"
+      }
+    }
+  },
+  "inventory": {
+    "back": "供应商概览",
+    "title": "我的库存",
+    "description": "追踪可用于新订单和交付的库存。",
+    "add": "添加库存物品",
+    "edit": "编辑库存物品",
+    "saveChanges": "保存更改",
+    "itemImage": "物品图片",
+    "uploadImage": "上传图片",
+    "removeImage": "移除图片",
+    "imageFormats": "PNG、JPG 或 WebP",
+    "itemPreview": "物品预览",
+    "itemName": "物品名称",
+    "itemNamePlaceholder": "产品或材料名称",
+    "category": "类别",
+    "categoryPlaceholder": "选择类别",
+    "unit": "单位",
+    "quantity": "数量",
+    "reorderLevel": "补货水平",
+    "unitPrice": "单价",
+    "totalValue": "总价值",
+    "available": "可用",
+    "reserved": "已预留",
+    "status": "状态",
+    "actions": "操作",
+    "items": "物品",
+    "unitsOnHand": "现有单位数",
+    "inventoryValue": "库存价值",
+    "lowStockItems": "低库存物品",
+    "searchPlaceholder": "搜索物品或类别",
+    "allStatuses": "所有状态",
+    "healthy": "正常",
+    "inStock": "有库存",
+    "lowStock": "低库存",
+    "outOfStock": "缺货",
+    "noMatching": "没有匹配的库存物品",
+    "noItems": "尚无库存物品",
+    "enterItemName": "请输入物品名称",
+    "selectCategory": "请选择类别",
+    "deleteTitle": "删除 {{itemName}}？",
+    "deleteDescription": "此库存记录将从您的供应商库存列表中移除。",
+    "deleted": "库存物品已删除",
+    "added": "库存物品已添加",
+    "updated": "库存物品已更新",
+    "saveError": "无法保存库存物品",
+    "deleteError": "无法删除库存物品"
+  },
+  "overview": {
+    "workspace": "供应商工作区",
+    "welcome": "欢迎回来，{{name}}",
+    "subtitle": "在一个地方管理采购订单、交付、收货单、发票和付款。",
+    "role": "供应商",
+    "notifications": "通知",
+    "unreadUpdates_one": "{{count}} 条未读更新",
+    "unreadUpdates_other": "{{count}} 条未读更新",
+    "viewNotifications": "查看通知"
+  },
+  "common": {
+    "back": "返回",
+    "view": "查看",
+    "approve": "批准",
+    "reject": "拒绝",
+    "deliver": "交付",
+    "cancel": "取消",
+    "delete": "删除",
+    "save": "保存",
+    "submit": "提交",
+    "loading": "加载中...",
+    "noData": "无数据",
+    "actions": "操作",
+    "status": "状态",
+    "uncategorized": "未分类"
+  }
+}

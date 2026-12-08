@@ -1,0 +1,93 @@
+{
+  "buttons": {
+    "save": "Simpan",
+    "cancel": "Batal",
+    "delete": "Padam",
+    "edit": "Edit",
+    "create": "Cipta",
+    "submit": "Hantar",
+    "back": "Kembali",
+    "next": "Seterusnya",
+    "confirm": "Sahkan",
+    "close": "Tutup",
+    "yes": "Ya",
+    "no": "Tidak",
+    "add": "Tambah",
+    "open": "Buka",
+    "refresh": "Muat semula",
+    "export": "Eksport",
+    "print": "Cetak",
+    "exportPDF": "Eksport sebagai PDF",
+    "exportExcel": "Eksport sebagai Excel",
+    "printDocument": "Cetak Dokumen"
+  },
+  "labels": {
+    "name": "Nama",
+    "email": "E-mel",
+    "phone": "Telefon",
+    "address": "Alamat",
+    "description": "Penerangan",
+    "status": "Status",
+    "date": "Tarikh",
+    "amount": "Jumlah",
+    "type": "Jenis",
+    "from": "Daripada",
+    "created": "Dicipta"
+  },
+  "all": "Semua",
+  "newPassword": "Kata laluan baharu",
+  "confirmPassword": "Sahkan kata laluan",
+  "backToSettings": "Kembali ke tetapan",
+  "messages": {
+    "success": "Operasi berjaya",
+    "error": "Operasi gagal",
+    "loading": "Memuatkan...",
+    "noData": "Tiada data tersedia",
+    "confirmDelete": "Adakah anda pasti mahu memadamkan?",
+    "unsavedChanges": "Anda mempunyai perubahan yang belum disimpan. Teruskan?"
+  },
+  "documentActions": {
+    "pdfExported": "PDF telah dieksport",
+    "pdfExportFailed": "Tidak dapat mengeksport PDF",
+    "printPreview": "Pratonton cetakan",
+    "printPreviewOpened": "Pratonton cetakan dibuka",
+    "printFailed": "Tidak dapat membuka dokumen cetakan",
+    "permissionDenied": "Kebenaran ditolak",
+    "noRecordsFound": "Tiada rekod ditemui",
+    "serverError": "Ralat pelayan berlaku",
+    "requestTimedOut": "Permintaan tamat masa"
+  },
+  "languages": {
+    "en": "English",
+    "zh": "简体中文",
+    "ms": "Bahasa Malaysia"
+  },
+  "login": {
+    "title": "Log Masuk",
+    "emailLabel": "Alamat E-mel",
+    "emailPlaceholder": "Masukkan e-mel anda",
+    "passwordLabel": "Kata Laluan",
+    "passwordPlaceholder": "Masukkan kata laluan anda",
+    "submitButton": "Log Masuk",
+    "forgotPassword": "Lupa Kata Laluan?",
+    "rememberMe": "Ingat saya",
+    "errorInvalidCredentials": "E-mel atau kata laluan tidak sah",
+    "errorNetworkError": "Ralat rangkaian. Sila cuba lagi.",
+    "subtitle": "Sila log masuk untuk mengakses permintaan kelulusan.",
+    "emailRequired": "Sila masukkan e-mel anda",
+    "passwordRequired": "Sila masukkan kata laluan anda",
+    "newToPortal": "Baharu di portal ini?",
+    "provisionedAccounts": "Akaun kakitangan disediakan oleh pentadbir anda.",
+    "needAccess": "Jika anda memerlukan akses, sila",
+    "contactAdmin": "hubungi pentadbir sistem"
+  },
+  "time": {
+    "justNow": "Baru sahaja",
+    "minutesAgo": "{{count}} minit lalu",
+    "minutesAgo_plural": "{{count}} minit lalu",
+    "hoursAgo": "{{count}} jam lalu",
+    "hoursAgo_plural": "{{count}} jam lalu",
+    "daysAgo": "{{count}} hari lalu",
+    "daysAgo_plural": "{{count}} hari lalu"
+  }
+}

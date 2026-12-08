@@ -1,0 +1,288 @@
+{
+  "modal": {
+    "title": "用户指南",
+    "description": "本指南根据您的角色提供系统使用信息。",
+    "yourRole": "您当前的角色是："
+  },
+  "gettingStarted": {
+    "title": "入门指南",
+    "welcome": "欢迎使用OptiMind ERP！本指南将帮助您导航系统并了解您的功能。",
+    "navigation": "导航",
+    "navItems": {
+      "sidebar": "使用侧边栏菜单访问不同的模块",
+      "profile": "点击右上角的个人资料图标访问设置和登出",
+      "overview": "概览页面显示您可用模块的快速访问磁贴",
+      "notifications": "通知显示在铃铛图标和概览页面中"
+    }
+  },
+  "admin": {
+    "title": "管理员指南",
+    "userManagement": "用户管理",
+    "whatYouCanDo": "您可以做什么：",
+    "userCapabilities": {
+      "create": "创建、编辑和管理用户账户",
+      "assignRoles": "分配和更改用户角色",
+      "activate": "激活或停用用户账户",
+      "auditLogs": "查看角色更改的审计日志"
+    },
+    "howToCreateUser": "如何创建新用户：",
+    "createUserSteps": {
+      "step1": "导航至用户与访问 → 用户管理",
+      "step2": "点击\"添加用户\"按钮",
+      "step3": "填写用户详细信息（姓名、电子邮件、角色）",
+      "step4": "设置初始密码",
+      "step5": "点击\"创建用户\""
+    },
+    "categoryManagement": "类别管理",
+    "categoryCapabilities": {
+      "items": "管理物品类别",
+      "units": "管理计量单位",
+      "suppliers": "分配供应商类型/类别"
+    }
+  },
+  "purchasing": {
+    "title": "采购工作流程",
+    "requestCreation": "采购申请创建",
+    "availableFor": "适用于：管理员、员工、部门主管、经理和财务角色",
+    "whatYouCanDo": "您可以做什么：",
+    "requestCapabilities": {
+      "create": "为所需物品创建采购申请",
+      "specify": "指定物品详细信息、数量和理由",
+      "draft": "保存草稿并在准备好后提交"
+    },
+    "howToCreateRequest": "如何创建采购申请：",
+    "createRequestSteps": {
+      "step1": "导航至采购 → 创建申请",
+      "step2": "填写申请详细信息（优先级、理由、交付日期）",
+      "step3": "添加物品：点击\"添加物品\"并指定详细信息",
+      "step4": "对于每个物品：名称、类别、数量、单位、估计价格",
+      "step5": "保存为草稿或提交审批"
+    },
+    "tips": "提示：",
+    "tipsList": {
+      "draft": "使用草稿功能保存进行中的工作",
+      "justification": "提供详细的理由以加快审批",
+      "dates": "设定实际的预期交付日期"
+    }
+  },
+  "approval": {
+    "title": "申请审批",
+    "requestApproval": "采购申请审批",
+    "availableFor": "适用于：管理员、经理和部门主管",
+    "whatYouCanDo": "您可以做什么：",
+    "approvalCapabilities": {
+      "review": "审查待处理的采购申请",
+      "approve": "批准或拒绝申请并附评论",
+      "viewDetails": "查看申请详细信息和理由"
+    },
+    "howToApprove": "如何批准申请：",
+    "approveSteps": {
+      "step1": "导航至采购 → 审批",
+      "step2": "点击待处理的申请以查看详细信息",
+      "step3": "审查物品、数量和理由",
+      "step4": "添加评论（可选）",
+      "step5": "点击\"批准\"或\"拒绝\""
+    },
+    "poCreation": "采购订单创建",
+    "howToCreatePO": "如何创建采购订单：",
+    "createPOSteps": {
+      "step1": "导航至采购 → 创建订单",
+      "step2": "选择已批准的采购申请",
+      "step3": "选择供应商",
+      "step4": "如需要，审查并调整物品详细信息",
+      "step5": "提交给经理审批"
+    }
+  },
+  "poApproval": {
+    "title": "采购订单管理",
+    "reviewApproval": "采购订单审查与批准",
+    "availableFor": "适用于：管理员和经理",
+    "whatYouCanDo": "您可以做什么：",
+    "poCapabilities": {
+      "review": "审查待处理的采购订单",
+      "approve": "批准或拒绝订单",
+      "viewDetails": "查看订单详细信息和供应商信息"
+    },
+    "howToApprove": "如何批准采购订单：",
+    "approveSteps": {
+      "step1": "导航至采购 → 订单审批",
+      "step2": "点击待处理的订单以查看详细信息",
+      "step3": "审查物品、定价和供应商",
+      "step4": "添加批准评论（可选）",
+      "step5": "点击\"批准\"或\"拒绝\""
+    },
+    "smartApproval": "采购订单创建",
+    "configureRules": "从已批准的采购申请创建采购订单：",
+    "smartCapabilities": {
+      "threshold": "导航至采购 → 创建订单",
+      "criteria": "选择已批准的申请及其供应商",
+      "navigate": "提交前检查物品数量、价格、税务和付款条款"
+    }
+  },
+  "finance": {
+    "title": "财务与资金管理",
+    "invoiceApproval": "供应商发票审批",
+    "availableFor": "适用于：管理员，以及财务部门的资金／财务专员",
+    "whatYouCanDo": "您可以做什么：",
+    "capabilities": {
+      "reviewInvoices": "审查供应商提交的发票",
+      "approveInvoices": "批准有效发票并创建付款记录",
+      "rejectInvoices": "拒绝发票并说明修改原因",
+      "monitorBudgets": "监控部门预算、预测和提交情况"
+    },
+    "howToReview": "如何审查发票：",
+    "reviewSteps": {
+      "step1": "导航至财务 -> 发票审批",
+      "step2": "打开待处理发票，并与采购订单和收货单比对",
+      "step3": "检查供应商、物品、金额、付款条款和附件信息",
+      "step4": "批准发票，或填写原因后拒绝",
+      "step5": "使用财务预算仪表板查看预算使用率和预测"
+    }
+  },
+  "budget": {
+    "title": "预算与预测",
+    "forecasting": "部门预算工作区",
+    "availableFor": "适用于获授权访问预算管理的角色",
+    "whatYouCanDo": "您可以做什么：",
+    "capabilities": {
+      "viewForecasts": "查看本部门的预算历史、使用情况和预测",
+      "generateForecast": "生成并查看本部门的预算预测",
+      "manageEvents": "添加或管理会影响部门预算的未来活动",
+      "submitNextMonth": "提交下个月预算提案",
+      "requestAdjustment": "提交并追踪部门预算调整申请",
+      "viewFinanceDashboard": "在具备财务部门权限时打开财务预算仪表板"
+    },
+    "howToAccess": "从侧边栏打开预算管理，然后选择部门预算预测。财务预算仪表板仅对已授权的财务用户显示。"
+  },
+  "payment": {
+    "title": "付款操作",
+    "processing": "供应商付款处理",
+    "availableFor": "适用于：管理员，以及财务部门的付款团队成员",
+    "whatYouCanDo": "您可以做什么：",
+    "capabilities": {
+      "viewQueue": "查看已批准的供应商付款队列",
+      "checkDueDates": "按优先级处理逾期和即将到期的付款",
+      "recordPayment": "记录付款方式、日期和交易参考号",
+      "uploadProof": "上传付款凭证并保留备注供审计查阅"
+    },
+    "howToProcess": "如何处理付款：",
+    "processSteps": {
+      "step1": "导航至财务 -> 付款处理",
+      "step2": "搜索或筛选待处理付款队列",
+      "step3": "打开付款并核对供应商、发票、金额和到期日期",
+      "step4": "输入付款方式、付款日期和交易参考号",
+      "step5": "附上付款凭证后确认付款"
+    }
+  },
+  "supplier": {
+    "title": "供应商履行",
+    "orderAcknowledgement": "订单确认",
+    "availableFor": "适用于：供应商",
+    "whatYouCanDo": "您可以做什么：",
+    "supplierCapabilities": {
+      "view": "查看分配给您的采购订单",
+      "acknowledge": "确认订单并确认交付日期",
+      "update": "更新订单状态"
+    },
+    "howToAcknowledge": "如何确认订单：",
+    "acknowledgeSteps": {
+      "step1": "导航至供应商概览 → 订单确认",
+      "step2": "点击待处理的订单",
+      "step3": "审查订单详细信息",
+      "step4": "确认预期交付日期",
+      "step5": "点击\"确认订单\""
+    },
+    "deliveryManagement": "交付管理",
+    "howToRecordDelivery": "如何记录交付：",
+    "deliverySteps": {
+      "step1": "导航至供应商概览 → 交付",
+      "step2": "选择已确认的订单",
+      "step3": "输入交付详细信息（日期、跟踪号码）",
+      "step4": "为每个物品指定交付数量",
+      "step5": "提交交付记录"
+    }
+  },
+  "supplierExtra": {
+    "inventoryManagement": "\u5e93\u5b58\u7ba1\u7406",
+    "howToManageInventory": "\u5982\u4f55\u7ba1\u7406\u5e93\u5b58：",
+    "inventorySteps": {
+      "step1": "\u5bfc\u822a\u81f3\u4f9b\u5e94\u5546\u6982\u89c8 -> \u5e93\u5b58",
+      "step2": "\u67e5\u770b\u5f53\u524d\u5e93\u5b58\u548c\u8865\u8d27\u6c34\u5e73",
+      "step3": "\u8865\u8d27\u6216\u5c65\u884c\u540e\u66f4\u65b0\u5e93\u5b58\u6570\u91cf",
+      "step4": "\u4fdd\u5b58\u66f4\u6539\u5e76\u5173\u6ce8\u5e93\u5b58\u4e0d\u8db3\u7684\u7269\u54c1"
+    },
+    "invoiceManagement": "\u4f9b\u5e94\u5546\u53d1\u7968",
+    "invoiceSteps": {
+      "step1": "\u5bfc\u822a\u81f3\u4f9b\u5e94\u5546\u6982\u89c8 -> \u53d1\u7968",
+      "step2": "\u6839\u636e\u5df2\u5b8c\u6210\u7684\u4ea4\u4ed8\u6216\u6536\u8d27\u5355\u521b\u5efa\u53d1\u7968",
+      "step3": "\u68c0\u67e5\u53d1\u7968\u53f7\u3001\u7269\u54c1\u3001\u91d1\u989d\u3001\u7a0e\u989d\u548c\u4ed8\u6b3e\u6761\u6b3e",
+      "step4": "\u63d0\u4ea4\u53d1\u7968\u5e76\u8ddf\u8e2a\u5ba1\u6279\u6216\u62d2\u7edd\u72b6\u6001"
+    },
+    "paymentTracking": "\u4ed8\u6b3e\u8ddf\u8e2a",
+    "paymentDescription": "\u6253\u5f00\u4f9b\u5e94\u5546\u6982\u89c8 -> \u4ed8\u6b3e\uff0c\u67e5\u770b\u4ed8\u6b3e\u72b6\u6001\u3001\u5230\u671f\u65e5\u671f\u548c\u5df2\u5b8c\u6210\u7684\u4ed8\u6b3e\u5386\u53f2\u3002"
+  },
+  "tracking": {
+    "title": "跟踪物品",
+    "itemTracking": "物品跟踪",
+    "whatYouCanDo": "您可以做什么：",
+    "trackingCapabilities": {
+      "requests": "跟踪您的采购申请状态",
+      "orders": "查看采购订单进度",
+      "deliveries": "监控交付和GRN状态",
+      "search": "按状态或日期搜索和筛选"
+    },
+    "howToTrack": "如何跟踪物品：",
+    "trackingSteps": {
+      "step1": "从侧边栏或概览导航至跟踪物品",
+      "step2": "使用筛选器查找您的物品",
+      "step3": "点击物品以查看详细状态",
+      "step4": "查看工作流程进度和当前阶段"
+    }
+  },
+  "profile": {
+    "title": "个人资料与设置",
+    "managing": "管理您的个人资料",
+    "whatYouCanDo": "您可以做什么：",
+    "profileCapabilities": {
+      "update": "更新您的个人资料信息",
+      "password": "更改您的密码",
+      "avatar": "上传个人资料头像",
+      "notifications": "配置通知偏好"
+    },
+    "howToUpdate": "如何更新您的个人资料：",
+    "updateSteps": {
+      "step1": "点击右上角的头像",
+      "step2": "选择\"个人资料\"",
+      "step3": "编辑您的信息",
+      "step4": "点击\"保存更改\""
+    },
+    "howToChangePassword": "如何更改您的密码：",
+    "passwordSteps": {
+      "step1": "转到个人资料 → 重置密码",
+      "step2": "输入当前密码",
+      "step3": "输入新密码（确认输入两次）",
+      "step4": "点击\"更改密码\""
+    }
+  },
+  "notifications": {
+    "title": "通知",
+    "understanding": "了解通知",
+    "description": "通知会让您了解重要事件和需要您注意的操作。",
+    "types": "通知类型：",
+    "typesList": {
+      "success": "成功",
+      "successDesc": "操作成功完成",
+      "info": "信息",
+      "infoDesc": "一般信息更新",
+      "warning": "警告",
+      "warningDesc": "需要注意的项目或拒绝"
+    },
+    "managing": "管理通知：",
+    "managingList": {
+      "click": "点击通知以查看详细信息并标记为已读",
+      "markAll": "使用\"全部标记为已读\"来清除最新通知",
+      "history": "在历史记录选项卡中查看通知历史",
+      "delete": "删除单个或所有历史通知"
+    }
+  }
+}

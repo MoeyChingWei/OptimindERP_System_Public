@@ -1,0 +1,46 @@
+@startuml
+title Sequence Diagram - Budget Prediction and Next-Month Submission
+
+actor "Department Executive / Manager" as Requester
+actor "Admin / Treasury Finance Officer" as Finance
+participant "Budget Pages" as BudgetPage
+participant "Budget Service" as Budget
+participant "Prediction Service" as Predictor
+participant "Notification Service" as Notify
+database "Budget Database" as DB
+
+Requester -> BudgetPage: Open Department Budget Overview
+BudgetPage -> Budget: Load usage, history and saved prediction
+Budget -> DB: Read department budget data
+DB --> Budget: Budget data and saved prediction
+Budget --> BudgetPage: Show budget information
+
+opt Requester generates a new prediction
+  Requester -> BudgetPage: Click Generate Prediction
+  BudgetPage -> Budget: Request next-month prediction
+  Budget -> Predictor: Analyse purchasing history and planned needs
+  Predictor -> DB: Save next-month prediction
+  Predictor --> BudgetPage: Show generated prediction
+end
+
+Requester -> BudgetPage: Open Submit Next Month Budget
+BudgetPage -> Budget: Load suggested budget and submission history
+Requester -> BudgetPage: Submit proposed budget and reason
+BudgetPage -> Budget: Create next-month budget submission
+Budget -> DB: Save submission as PENDING
+Budget -> Notify: Notify Finance reviewers
+
+Finance -> BudgetPage: Open Budget Approval Queue
+BudgetPage -> Budget: Load pending requests
+Finance -> BudgetPage: Approve or reject request
+BudgetPage -> Budget: Save review decision
+
+alt Request rejected
+  Budget -> DB: Save request as REJECTED
+  Budget -> Notify: Notify Department Executive / Manager
+else Request approved
+  Budget -> DB: Save request as APPROVED
+  Budget -> DB: Create or update target monthly budget
+  Budget -> Notify: Notify Department Executive / Manager
+end
+@enduml

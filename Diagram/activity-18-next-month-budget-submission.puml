@@ -1,0 +1,39 @@
+@startuml
+title Activity 18 - Department Executive / Manager Submits Next-Month Budget
+
+|Department Executive / Manager|
+start
+:Open Submit Next Month Budget;
+
+|System|
+:Set the target period to next month;
+:Load the requester's department;
+:Load the AI suggested budget, if available;
+:Load the department's submission history;
+
+if (An active submission exists?) then (yes)
+  |Department Executive / Manager|
+  :View the existing submission status;
+  :Wait for Finance review;
+  stop
+else (no)
+  |Department Executive / Manager|
+  :Enter proposed budget and reason;
+  :Submit to Finance;
+
+  |System|
+  :Validate a positive budget amount
+and a reason of at least 20 characters;
+  if (Input is valid?) then (yes)
+    :Create a PENDING next-month budget submission;
+    :Refresh the submission history;
+    |Department Executive / Manager|
+    :See the submitted status;
+    stop
+  else (no)
+    |Department Executive / Manager|
+    :See the input validation message;
+    stop
+  endif
+endif
+@enduml

@@ -1,0 +1,100 @@
+{
+  "title": "Tetapan",
+  "sections": {
+    "categorySelection": "Kategori Pemilihan",
+    "companyAddress": "Alamat Syarikat",
+    "supplierCompanyAddress": "Alamat Syarikat Pembekal",
+    "feedback": "Maklum Balas",
+    "aiAssistant": "Pembantu AI"
+  },
+  "actions": {
+    "open": "Buka",
+    "manage": "Urus",
+    "cancel": "Batal"
+  },
+  "description": "Urus keutamaan dan konfigurasi sistem anda",
+  "companyAddress": {
+    "title": "Alamat Syarikat",
+    "supplierTitle": "Alamat Syarikat Pembekal",
+    "label": "Alamat penghantaran / pengakuan pesanan",
+    "supplierLabel": "Alamat syarikat pembekal anda",
+    "description": "Alamat ini digunakan apabila sistem menjana butiran pengakuan pesanan untuk pembekal.",
+    "supplierDescription": "Alamat ini disimpan untuk akaun pembekal anda sahaja.",
+    "nameLabel": "Nama syarikat",
+    "supplierNameLabel": "Nama syarikat pembekal",
+    "namePlaceholder": "Masukkan nama syarikat",
+    "supplierNamePlaceholder": "Masukkan nama syarikat pembekal anda",
+    "logoLabel": "Logo syarikat",
+    "uploadLogo": "Muat naik imej",
+    "removeLogo": "Buang logo",
+    "placeholder": "Masukkan alamat syarikat",
+    "supplierPlaceholder": "Masukkan alamat syarikat pembekal anda",
+    "saveButton": "Simpan Butiran"
+  },
+  "gmail": {
+    "title": "Sambungkan Gmail",
+    "description": "Susun e-mel OptiMind secara automatik dengan label Gmail.",
+    "connected": "Disambungkan",
+    "disconnected": "Tidak disambungkan",
+    "connectedMessage": "Gmail disambungkan ke OptiMind"
+  },
+  "taxInformation": {
+    "title": "Maklumat cukai",
+    "tileDescription": "Tetapkan cukai lalai yang digunakan untuk pesanan pembelian anda.",
+    "backLabel": "Kembali ke Tetapan",
+    "notice": "Tetapan ini digunakan sekali pada jumlah setiap pesanan pembelian, bukan pada item inventori individu.",
+    "defaultOrderTax": "Cukai pesanan lalai",
+    "description": "Tetapan anda disimpan secara berasingan dan digunakan apabila pembeli memilih item inventori anda.",
+    "taxApplies": "Cukai dikenakan pada pesanan pembelian saya",
+    "taxes": "Cukai",
+    "addTax": "Tambah cukai",
+    "removeTax": "Buang cukai",
+    "yes": "Ya",
+    "no": "Tidak",
+    "taxType": "Jenis cukai",
+    "taxRate": "Kadar cukai (%)",
+    "selectTaxType": "Pilih jenis cukai",
+    "selectTaxTypeError": "Pilih jenis cukai",
+    "taxRateError": "Masukkan kadar cukai",
+    "salesTax": "Cukai jualan",
+    "serviceTax": "Cukai perkhidmatan",
+    "otherTax": "Cukai lain",
+    "noTax": "Tiada cukai",
+    "preview": "Pratonton",
+    "orderSubtotal": "Jumlah kecil pesanan",
+    "totalPayable": "Jumlah perlu dibayar",
+    "newRequestsOnly": "Perubahan hanya menjejaskan permintaan pembelian baharu.",
+    "save": "Simpan tetapan cukai",
+    "saved": "Tetapan cukai disimpan",
+    "loadError": "Tidak dapat memuatkan tetapan cukai",
+    "saveError": "Tidak dapat menyimpan tetapan cukai"
+  },
+  "paymentDetails": {
+    "title": "Butiran pembayaran", "tileDescription": "Urus akaun bank yang digunakan untuk menerima pembayaran pembekal.", "backLabel": "Kembali ke Tetapan", "description": "Butiran ini hanya dikongsi dengan Kewangan untuk pembayaran pembekal yang diluluskan.", "bankName": "Nama bank", "accountName": "Nama pemegang akaun", "accountNumber": "Nombor akaun", "accountNumberRule": "Gunakan huruf, nombor, ruang atau tanda sempang sahaja", "save": "Simpan butiran pembayaran", "saved": "Butiran pembayaran dikemas kini", "loadError": "Tidak dapat memuatkan butiran pembayaran", "saveError": "Tidak dapat menyimpan butiran pembayaran"
+  },
+  "aiAssistant": {
+    "configuration": "Konfigurasi Pembantu AI", "description": "Konfigurasi dan urus pembantu AI untuk mengautomasikan tugas perolehan", "tip": "Petua:", "tipDescription": "Klik mana-mana kad Ejen Utama untuk melihat semua Sub-Ejennya", "settings": "Tetapan", "title": "Pembantu AI", "notFound": "Tidak Ditemui", "mainAgentNotFound": "Ejen Utama Tidak Ditemui", "mainAgentNotFoundDescription": "Kategori ejen yang diminta tidak ditemui.", "noSubAgents": "Tiada Sub-Ejen Tersedia", "noSubAgentsDescription": "Tiada sub-ejen dikonfigurasi untuk kategori ini pada masa ini.", "viewDetails": "Lihat Butiran", "viewDetailsFor": "Lihat butiran untuk {{name}}", "viewAgents": "Lihat ejen {{name}}", "subAgents": "{{count}} Sub-Ejen", "clickForDetails": "Klik untuk melihat butiran", "breadcrumb": "Jejak navigasi", "goBack": "Kembali", "closeModal": "Tutup modal", "about": "Tentang", "workflow": "Aliran kerja", "gotIt": "Faham",
+    "agents": { "supplier-analysis-agent": { "name": "Ejen Analisis Pembekal", "description": "Menganalisis prestasi pembekal dan metrik kebolehpercayaan", "workflow": { "0": { "label": "Pengumpulan Data", "description": "Mengumpulkan data prestasi pembekal daripada pelbagai sumber" }, "1": { "label": "Pengiraan Metrik", "description": "Mengira KPI termasuk kualiti, penghantaran dan kos" }, "2": { "label": "Pemarkahan", "description": "Menjana kad skor berwajaran bagi setiap pembekal" }, "3": { "label": "Pelaporan", "description": "Mencipta laporan prestasi dengan analisis trend" } } } }
+  },
+  "feedback": {
+    "title": "Maklum Balas",
+    "subtitle": "Hantar isu, penambahbaikan, atau komen. Semua pentadbir akan menerima pemberitahuan.",
+    "submitTitle": "Hantar maklum balas",
+    "allFeedbackTitle": "Semua maklum balas",
+    "typeLabel": "Jenis",
+    "descriptionLabel": "Penerangan",
+    "descriptionPlaceholder": "Sila terangkan isu atau idea dengan terperinci.",
+    "type": {
+      "issue": "Isu",
+      "improvement": "Penambahbaikan",
+      "comment": "Komen"
+    },
+    "table": {
+      "type": "Jenis",
+      "description": "Penerangan",
+      "from": "Daripada",
+      "status": "Status",
+      "created": "Dicipta"
+    }
+  }
+}

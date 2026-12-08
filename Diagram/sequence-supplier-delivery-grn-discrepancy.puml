@@ -1,0 +1,43 @@
+@startuml
+title Sequence Diagram - Supplier Delivery and Goods Receipt
+
+actor Supplier
+actor Requester
+participant "Supplier and GRN Pages" as Page
+participant "Workflow Service" as Workflow
+participant "Notification Service" as Notify
+database "Workflow Database" as DB
+
+Supplier -> Page: Open order acknowledgement
+Supplier -> Page: Approve or reject the order
+Page -> Workflow: Save acknowledgement decision
+
+alt Order rejected
+  Workflow -> DB: Update acknowledgement status to REJECTED
+  Workflow -> Notify: Notify requester
+else Order approved
+  Workflow -> DB: Create delivery record with status PENDING_DELIVERY
+  Workflow -> Notify: Notify requester
+
+  Supplier -> Page: Open pending delivery and click Deliver
+  Page -> Workflow: Confirm delivery
+  Workflow -> DB: Save delivery as DELIVERED
+  Workflow -> DB: Create GRN as PENDING_GRN
+  Workflow -> Notify: Notify requester that goods were delivered
+
+  Requester -> Page: Open pending GRN and check goods
+  Requester -> Page: Confirm receipt or report discrepancy
+  Page -> Workflow: Save GRN decision
+
+  alt Goods received correctly
+    Workflow -> DB: Save GRN as RECEIVED
+    Workflow -> DB: Create Supplier Invoice draft
+    Workflow -> Notify: Notify requester and supplier
+  else Discrepancy reported
+    Workflow -> DB: Save GRN as DISCREPANCY
+    Workflow -> Notify: Notify supplier of discrepancy
+    Supplier -> Page: Create replacement delivery
+    Page -> Workflow: Create PENDING_DELIVERY record
+  end
+end
+@enduml

@@ -1,0 +1,93 @@
+{
+  "buttons": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "submit": "Submit",
+    "back": "Back",
+    "next": "Next",
+    "confirm": "Confirm",
+    "close": "Close",
+    "yes": "Yes",
+    "no": "No",
+    "add": "Add",
+    "open": "Open",
+    "refresh": "Refresh",
+    "export": "Export",
+    "print": "Print",
+    "exportPDF": "Export as PDF",
+    "exportExcel": "Export as Excel",
+    "printDocument": "Print Document"
+  },
+  "labels": {
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "description": "Description",
+    "status": "Status",
+    "date": "Date",
+    "amount": "Amount",
+    "type": "Type",
+    "from": "From",
+    "created": "Created"
+  },
+  "all": "All",
+  "newPassword": "New password",
+  "confirmPassword": "Confirm password",
+  "backToSettings": "Back to settings",
+  "messages": {
+    "success": "Operation successful",
+    "error": "Operation failed",
+    "loading": "Loading...",
+    "noData": "No data available",
+    "confirmDelete": "Are you sure you want to delete?",
+    "unsavedChanges": "You have unsaved changes. Continue?"
+  },
+  "documentActions": {
+    "pdfExported": "PDF exported",
+    "pdfExportFailed": "Unable to export PDF",
+    "printPreview": "Print preview",
+    "printPreviewOpened": "Print preview opened",
+    "printFailed": "Unable to open print document",
+    "permissionDenied": "Permission denied",
+    "noRecordsFound": "No records found",
+    "serverError": "Server error occurred",
+    "requestTimedOut": "Request timed out"
+  },
+  "languages": {
+    "en": "English",
+    "zh": "简体中文",
+    "ms": "Bahasa Malaysia"
+  },
+  "login": {
+    "title": "Sign In",
+    "emailLabel": "Email Address",
+    "emailPlaceholder": "Enter your email",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "submitButton": "Sign In",
+    "forgotPassword": "Forgot Password?",
+    "rememberMe": "Remember me",
+    "errorInvalidCredentials": "Invalid email or password",
+    "errorNetworkError": "Network error. Please try again.",
+    "subtitle": "Please sign in to access approval requests.",
+    "emailRequired": "Please enter your email",
+    "passwordRequired": "Please enter your password",
+    "newToPortal": "New to this portal?",
+    "provisionedAccounts": "Staff accounts are provisioned by your administrator.",
+    "needAccess": "If you need access, please",
+    "contactAdmin": "contact system admin"
+  },
+  "time": {
+    "justNow": "Just now",
+    "minutesAgo": "{{count}} min ago",
+    "minutesAgo_plural": "{{count}} mins ago",
+    "hoursAgo": "{{count}} hour ago",
+    "hoursAgo_plural": "{{count}} hours ago",
+    "daysAgo": "{{count}} day ago",
+    "daysAgo_plural": "{{count}} days ago"
+  }
+}

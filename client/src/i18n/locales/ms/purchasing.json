@@ -1,0 +1,110 @@
+{
+  "moduleTitle": "Modul Pembelian",
+  "purchaseRequest": {
+    "title": "Permintaan Pembelian",
+    "review": {
+      "title": "Semakan PR",
+      "hint": "Semak data permintaan yang dikemukakan",
+      "table": { "prNo": "No. PR", "status": "Status", "itemSummary": "Ringkasan Item", "department": "Jabatan", "requester": "Pemohon", "items": "Item", "total": "Jumlah", "moreItems": "+ {{count}} item lagi" },
+      "filter": { "filterByDate": "Tapis mengikut tarikh", "searchPlaceholder": "Cari no. PR, item, status..." },
+      "section": { "draft": "Draf", "otherStatus": "Status Lain" },
+      "status": { "draft": "Draf", "submitted": "Dikemukakan", "approved": "Diluluskan", "rejected": "Ditolak", "pendingApproval": "Menunggu Kelulusan", "ordered": "Dipesan", "closed": "Ditutup" },
+      "actions": { "view": "Lihat", "create": "Cipta", "delete": "Padam", "deleteSelected": "Padam permintaan pembelian yang dipilih?" },
+      "messages": { "deleteSuccess": "Permintaan pembelian yang dipilih telah dipadam.", "noPurchaseRequestsFound": "Tiada permintaan pembelian ditemui." }
+    },
+    "approval": {
+      "title": "Kelulusan Permintaan Pembelian", "hint": "Luluskan permintaan pembelian", "selfApproval": "Kelulusan Sendiri",
+      "table": { "prNo": "No. PR", "status": "Status", "requester": "Pemohon", "department": "Jabatan", "items": "Item", "total": "Jumlah" },
+      "filter": { "filterByDate": "Tapis mengikut tarikh", "searchPlaceholder": "Cari no. PR, pemohon, item..." },
+      "summary": "{{count}} permintaan dikemukakan",
+      "actions": { "view": "Lihat", "approve": "Lulus", "reject": "Tolak" },
+      "messages": { "approved": "{{prNumber}} telah diluluskan.", "rejected": "{{prNumber}} telah ditolak.", "noPendingApprovals": "Tiada kelulusan permintaan pembelian yang menunggu." }
+    },
+    "detail": {
+      "title": "Butiran Permintaan Pembelian", "approvalTitle": "Butiran Kelulusan Permintaan Pembelian",
+      "summary": { "prNumber": "Nombor PR", "requestDate": "Tarikh Permintaan", "items": "Item", "total": "Jumlah" },
+      "info": { "title": "Maklumat Permintaan", "approvalTitle": "Gambaran Kelulusan", "requester": "Pemohon", "department": "Jabatan", "paymentTerms": "Terma Pembayaran", "status": "Status", "currentStatus": "Status Semasa", "matchedSuppliers": "Pembekal yang Sepadan" },
+      "items": {
+        "title": "Pecahan Item", "submittedTitle": "Item yang Dikemukakan", "description": "Semak setiap item yang diminta, pembekal yang dipilih, kuantiti dan harga sebelum menghantar permintaan ini.", "approvalDescription": "Semak semua item yang diminta, pembekal yang ditetapkan dan harga sebelum meluluskan permintaan pembelian ini. Kelulusan akan menjana pesanan pembelian draf.", "item": "Item {{index}}",
+        "fields": { "description": "Penerangan", "quantity": "Kuantiti", "unit": "Unit", "unitPrice": "Harga Unit", "lineTotal": "Jumlah Baris", "assignedSupplier": "Pembekal yang Ditetapkan", "supplierEmail": "E-mel Pembekal", "noDescription": "Tiada penerangan diberikan", "noSupplier": "Tiada pembekal dipilih" }
+      },
+      "actions": { "edit": "Sunting", "submit": "Hantar", "approve": "Lulus", "reject": "Tolak", "back": "Kembali" },
+      "status": { "draft": "Draf", "submitted": "Dikemukakan", "approved": "Diluluskan", "rejected": "Ditolak" },
+      "messages": { "submitted": "{{prNumber}} telah dikemukakan.", "approved": "{{prNumber}} telah diluluskan.", "rejected": "{{prNumber}} telah ditolak.", "notFound": "Butiran permintaan pembelian tidak ditemui." },
+      "modal": { "rejectTitle": "Tolak Permintaan Pembelian", "rejectLabel": "permintaan pembelian ini" }
+    },
+    "creation": {
+      "title": "Cipta Permintaan Pembelian", "editTitle": "Sunting Permintaan Pembelian",
+      "form": {
+        "prNumber": "Nombor PR", "requestDate": "Tarikh Permintaan", "requestBy": "Diminta Oleh", "department": "Jabatan", "paymentTerms": "Terma Pembayaran", "itemDetails": "Butiran Item", "itemDetail": "Butiran Item {{index}}", "itemName": "Nama Item", "itemCategory": "Kategori Item", "itemDescription": "Penerangan Item", "quantity": "Kuantiti", "unitOfMeasurement": "Unit Ukuran", "estimatedUnitPrice": "Anggaran Harga Seunit", "lineTotal": "Jumlah Baris (item ini)", "requestTotal": "Anggaran Jumlah Permintaan (semua item)", "supplierDetail": "Butiran Pembekal",
+        "placeholders": { "paymentTerms": "Pilih terma pembayaran", "itemName": "cth. hab USB-C", "itemCategory": "Pilih atau tambah kategori", "itemDescription": "Spesifikasi, tujuan dan sebagainya", "unitOfMeasurement": "Pilih atau tambah unit" },
+        "validation": { "paymentTermsRequired": "Pilih terma pembayaran", "itemNameRequired": "Masukkan nama item", "categoryRequired": "Pilih kategori", "descriptionRequired": "Masukkan penerangan", "quantityRequired": "Masukkan kuantiti", "quantityPositive": "Kuantiti mesti melebihi 0", "unitRequired": "Pilih unit", "unitPriceRequired": "Masukkan harga seunit", "unitPriceNonNegative": "Harga seunit tidak boleh negatif", "atLeastOneItem": "Tambah sekurang-kurangnya satu butiran item." },
+        "paymentTermOptions": { "DUE_ON_RECEIPT": "Bayar semasa diterima", "NET_7": "Dalam 7 hari", "NET_30": "Dalam 30 hari", "NET_60": "Dalam 60 hari", "NET_90": "Dalam 90 hari" }
+      },
+      "supplier": { "selectCategory": "Pilih kategori item untuk melihat pembekal yang sepadan.", "multipleMatched": "Beberapa pembekal sepadan dengan kategori ini. Sila pilih satu.", "noMatch": "Tiada jenis pembekal sepadan untuk kategori \"{{category}}\".", "noDepartment": "Tiada Jabatan" },
+      "actions": { "clearAll": "Kosongkan Semua", "remove": "Buang", "addItemDetail": "Tambah Butiran Item", "calculateTotal": "Kira Jumlah", "saveAsDraft": "Simpan sebagai Draf", "submit": "Hantar", "back": "Kembali" },
+      "messages": { "draftSaved": "Draf disimpan secara setempat (DRAF).", "draftUpdated": "Draf permintaan pembelian dikemas kini.", "submitted": "Permintaan pembelian telah dihantar (disimpan secara setempat sebagai DIKEMUKAKAN).", "updatedAndSubmitted": "Permintaan pembelian dikemas kini dan dihantar.", "totalCalculated": "Jumlah permintaan: {{currency}} {{total}} (semua baris)", "draftNotFound": "Draf tidak ditemui." }
+    }
+  },
+  "purchaseOrder": {
+    "title": "Pesanan Pembelian",
+    "review": {
+      "title": "Semakan PO", "hint": "Semak pesanan pembelian",
+      "table": { "poNo": "No. PO", "status": "Status", "itemSummary": "Ringkasan Item", "department": "Jabatan", "createdBy": "Dicipta Oleh", "items": "Item", "total": "Jumlah", "moreItems": "+ {{count}} item lagi" },
+      "filter": { "filterByDate": "Tapis mengikut tarikh", "searchPlaceholder": "Cari no. PO, item, status..." },
+      "section": { "draft": "Draf", "otherStatus": "Status Lain" },
+      "status": { "draft": "Draf", "submitted": "Dikemukakan", "approved": "Diluluskan", "rejected": "Ditolak" },
+      "actions": { "view": "Lihat", "create": "Cipta", "delete": "Padam", "deleteSelected": "Padam pesanan pembelian yang dipilih?" },
+      "messages": { "deleteSuccess": "Pesanan pembelian yang dipilih telah dipadam.", "noPurchaseOrdersFound": "Tiada pesanan pembelian ditemui." }
+    },
+    "approval": {
+      "title": "Kelulusan Pesanan Pembelian", "hint": "Luluskan pesanan pembelian",
+      "table": { "poNo": "No. PO", "status": "Status", "createdBy": "Dicipta Oleh", "department": "Jabatan", "items": "Item", "total": "Jumlah" },
+      "filter": { "filterByDate": "Tapis mengikut tarikh", "searchPlaceholder": "Cari no. PO, dicipta oleh, item..." }, "summary": "{{count}} pesanan dikemukakan",
+      "actions": { "view": "Lihat", "approve": "Lulus", "reject": "Tolak" },
+      "messages": { "approved": "{{poNumber}} telah diluluskan.", "approvedWithAcknowledgements": "{{poNumber}} telah diluluskan. {{count}} pengakuan pesanan dihantar kepada pembekal yang sepadan.", "approvedWithAcknowledgement": "{{poNumber}} telah diluluskan. 1 pengakuan pesanan dihantar kepada pembekal yang sepadan.", "approvedNoAcknowledgement": "{{poNumber}} telah diluluskan, tetapi tiada pengakuan pesanan dicipta kerana tiada pembekal ditetapkan pada item PO.", "rejected": "{{poNumber}} telah ditolak.", "noPendingApprovals": "Tiada kelulusan pesanan pembelian yang menunggu." }
+    },
+    "detail": {
+      "title": "Butiran Pesanan Pembelian", "approvalTitle": "Butiran Kelulusan Pesanan Pembelian",
+      "summary": { "poNumber": "Nombor PO", "createdDate": "Tarikh Dicipta", "items": "Item", "total": "Jumlah" },
+      "info": { "title": "Maklumat Pesanan", "approvalTitle": "Gambaran Kelulusan", "sourcePr": "PR Sumber", "prRequester": "Pemohon PR", "createdBy": "Dicipta Oleh", "department": "Jabatan", "status": "Status", "currentStatus": "Status Semasa", "matchedSuppliers": "Pembekal yang Sepadan", "currency": "Mata Wang", "rejectedBy": "Ditolak Oleh", "rejectDescription": "Penerangan Penolakan" },
+      "items": { "title": "Item yang Dipesan", "submittedTitle": "Item PO yang Dikemukakan", "description": "Semak item baris PO, penetapan pembekal dan harga sebelum menghantar pesanan ini untuk kelulusan.", "approvalDescription": "Semak pesanan pembelian ini sebelum membuat keputusan untuk meluluskan atau menolaknya. Apabila diluluskan, sistem akan menjana rekod pengakuan pesanan khusus pembekal daripada pembekal yang ditetapkan pada item PO ini.", "item": "Item {{index}}" },
+      "actions": { "edit": "Sunting", "submit": "Hantar", "approve": "Lulus", "reject": "Tolak", "back": "Kembali" },
+      "status": { "draft": "Draf", "submitted": "Dikemukakan", "approved": "Diluluskan", "rejected": "Ditolak" },
+      "messages": { "submitted": "{{poNumber}} telah dikemukakan.", "notFound": "Butiran pesanan pembelian tidak ditemui." },
+      "modal": { "rejectTitle": "Tolak Pesanan Pembelian", "rejectLabel": "pesanan pembelian ini" }
+    },
+    "creation": {
+      "title": "Cipta Pesanan Pembelian", "editTitle": "Sunting Pesanan Pembelian",
+      "form": {
+        "poNumber": "Nombor PO", "createdDate": "Tarikh Dicipta", "createdBy": "Dicipta Oleh", "department": "Jabatan", "poDetails": "Butiran PO", "poItem": "Item PO {{index}}", "sourcePrNumber": "Nombor PR Sumber", "prRequester": "Pemohon PR", "itemName": "Nama Item", "itemCategory": "Kategori Item", "itemDescription": "Penerangan Item", "supplierName": "Nama Pembekal", "supplierEmail": "E-mel Pembekal", "quantity": "Kuantiti", "unitOfMeasurement": "Unit Ukuran", "estimatedUnitPrice": "Anggaran Harga Seunit", "lineTotal": "Jumlah Baris (item ini)", "poTotal": "Anggaran Jumlah PO (semua item)",
+        "placeholders": { "sourcePrNumber": "cth. PR-20260414-ABCD", "prRequester": "Pemohon daripada PR yang diluluskan", "itemName": "cth. kaki monitor", "itemCategory": "Pilih atau tambah kategori", "itemDescription": "Spesifikasi, tujuan dan sebagainya", "supplierName": "Nama pembekal yang ditetapkan", "supplierEmail": "supplier@email.com", "unitOfMeasurement": "Pilih atau tambah unit" },
+        "validation": { "sourcePrNumberRequired": "Masukkan nombor PR sumber", "itemNameRequired": "Masukkan nama item", "categoryRequired": "Pilih kategori", "descriptionRequired": "Masukkan penerangan", "quantityRequired": "Masukkan kuantiti", "quantityPositive": "Kuantiti mesti melebihi 0", "unitRequired": "Pilih unit", "unitPriceRequired": "Masukkan harga seunit", "unitPriceNonNegative": "Harga seunit tidak boleh negatif", "atLeastOneItem": "Tambah sekurang-kurangnya satu item PO." }
+      },
+      "actions": { "clearAll": "Kosongkan Semua", "remove": "Buang", "addPoItem": "Tambah Item PO", "calculateTotal": "Kira Jumlah", "saveAsDraft": "Simpan sebagai Draf", "submit": "Hantar", "back": "Kembali" },
+      "messages": { "draftSaved": "Pesanan pembelian disimpan sebagai draf.", "draftUpdated": "Draf pesanan pembelian dikemas kini.", "submitted": "Pesanan pembelian telah dihantar.", "updatedAndSubmitted": "Pesanan pembelian dikemas kini dan dihantar.", "totalCalculated": "Jumlah PO: {{currency}} {{total}} (semua baris)", "draftNotFound": "Draf pesanan pembelian tidak ditemui." }
+    }
+  },
+  "delivery": { "title": "Penghantaran", "description": "Jejak penghantaran berkaitan pembelian, kemas kini status penghantaran dan rekodkan bukti penghantaran." },
+  "grn": {
+    "title": "GRN", "fullTitle": "Nota Penerimaan Barangan", "hint": "Nota Penerimaan Barangan",
+    "list": {
+      "title": "Nota Penerimaan Barangan", "table": { "orderNo": "No. Pesanan (No. Penghantaran)", "status": "Status", "requester": "Pemohon", "supplier": "Pembekal", "items": "Item", "reason": "Sebab" },
+      "filter": { "filterByDate": "Tapis mengikut tarikh", "searchPlaceholder": "Cari no. pesanan, pemohon, pembekal..." },
+      "section": { "myGrnData": "Data GRN Saya", "otherGrnData": "Data GRN Lain", "searchMyGrn": "Cari data GRN saya...", "searchOtherGrn": "Cari data GRN lain..." },
+      "status": { "pendingGrn": "Menunggu GRN", "received": "Diterima", "discrepancy": "Ketidakpadanan", "redeliveryInProgress": "Penghantaran semula sedang dijalankan", "resolvedAfterRedelivery": "Selesai selepas penghantaran semula" },
+      "actions": { "view": "Lihat", "back": "Kembali" },
+      "messages": { "noGrnRecordsInMy": "Tiada rekod GRN ditemui dalam Data GRN Saya.", "noGrnRecordsInOther": "Tiada rekod GRN ditemui dalam Data GRN Lain.", "noGrnRecords": "Tiada rekod GRN ditemui." }
+    },
+    "detail": {
+      "title": "Butiran GRN", "summary": { "orderNumber": "Nombor Pesanan (No. Penghantaran)", "createdDate": "Tarikh Dicipta", "items": "Item", "total": "Jumlah" },
+      "info": { "title": "Gambaran GRN", "sourcePr": "PR Sumber", "originalOrderNo": "Nombor Pesanan Asal", "purchaseRequester": "Pemohon Pembelian", "createdBy": "Dicipta Oleh", "supplier": "Pembekal", "supplierEmail": "E-mel Pembekal", "department": "Jabatan", "currentStatus": "Status Semasa", "companyAddress": "Alamat Syarikat", "discrepancyReason": "Sebab Ketidakpadanan" },
+      "items": { "title": "Item GRN", "description": "Semak butiran pesanan yang dihantar dan kemas kini hasil GRN sebagai diterima atau ketidakpadanan." },
+      "actions": { "received": "Diterima", "discrepancy": "Ketidakpadanan", "back": "Kembali" },
+      "modal": { "discrepancyTitle": "Masukkan sebab ketidakpadanan", "discrepancyPlaceholder": "Terangkan perkara yang hilang/salah pada item yang dihantar...", "submitDiscrepancy": "Hantar Ketidakpadanan" },
+      "messages": { "received": "{{poNumber}} ditandakan sebagai diterima.", "discrepancyUpdated": "{{poNumber}} dikemas kini dengan sebab ketidakpadanan.", "discrepancyReasonRequired": "Sila masukkan sebab ketidakpadanan", "notFound": "Butiran GRN tidak ditemui." }
+    }
+  },
+  "approvalCentre": { "back": "Kembali ke Pembelian", "title": "Pusat Kelulusan", "description": "Semak permintaan pembelian dan pesanan pembelian yang menunggu kelulusan jabatan anda.", "purchaseRequestApprovals": "Kelulusan Permintaan Pembelian", "purchaseOrderApprovals": "Kelulusan Pesanan Pembelian" },
+  "common": { "back": "Kembali", "view": "Lihat", "edit": "Sunting", "delete": "Padam", "create": "Cipta", "submit": "Hantar", "approve": "Lulus", "reject": "Tolak", "cancel": "Batal", "save": "Simpan", "close": "Tutup", "confirm": "Sahkan", "loading": "Memuatkan...", "noData": "Tiada data", "actions": "Tindakan", "status": "Status", "draft": "Draf", "submitted": "Dikemukakan", "approved": "Diluluskan", "rejected": "Ditolak", "uncategorized": "Tidak dikategorikan" }
+}

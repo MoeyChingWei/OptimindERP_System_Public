@@ -1,0 +1,63 @@
+{
+  "title": "仪表板概览",
+  "welcome": "欢迎回来，{{name}}！",
+  "cards": {
+    "pendingApprovals": "待审批",
+    "purchaseRequests": "采购申请",
+    "purchaseOrders": "采购订单",
+    "monthlySpending": "月度支出"
+  },
+  "charts": {
+    "purchasingTrend": "采购趋势",
+    "spendingByCategory": "分类支出"
+  },
+  "quickActions": {
+    "title": "快捷操作",
+    "createPurchaseRequest": "创建采购申请",
+    "trackingItems": "跟踪项目",
+    "approveRequests": "审批申请",
+    "createPurchaseOrder": "创建采购订单",
+    "viewPurchaseOrders": "查看采购订单"
+  },
+  "recentActivity": {
+    "title": "最近活动",
+    "noNewActivity": "无新活动"
+  },
+  "overview": {
+    "workspaceOverview": "工作区概览",
+    "actionCentre": "行动中心",
+    "notifications": "通知",
+    "unreadUpdates_one": "{{count}} 条未读更新",
+    "unreadUpdates_other": "{{count}} 条未读更新",
+    "openWorkspace": "打开工作区",
+    "operationsSnapshot": "运营概览",
+    "liveWorkload": "实时工作量",
+    "keepWorkFlowing": "保持工作流畅",
+    "workFlowingHint": "优先处理今天需要决定或跟进的事项。",
+    "allClear": "一切正常",
+    "actionRequired": "需要处理",
+    "startTask": "开始任务",
+    "roles": {
+      "employee": "我的工作", "manager": "部门经理概览", "departmentExecutive": "部门主管概览", "finance": "财务控制中心", "payment": "付款运营"
+    },
+    "roleSubtitles": {
+      "employee": "在一个地方查看您的申请、采购订单和跟踪项目。", "management": "监控部门采购、预算使用情况和待处理工作。", "finance": "审查发票审批、预算提交和财务异常。", "payment": "优先处理即将到期、逾期及已完成的供应商付款。"
+    },
+    "quickActions": {
+      "departmentBudget": "部门预算", "supplierInvoiceApproval": "供应商发票审批", "paymentProcessing": "付款处理", "budgetAdjustment": "预算调整", "submitNextMonthBudget": "提交下月预算", "budgetControlCentre": "预算控制中心"
+    },
+    "financeQueue": {
+      "invoiceApprovals": "发票审批", "invoiceApprovalsHint": "等待审核的供应商发票", "nextMonthBudgetApprovals": "下月预算审批", "nextMonthBudgetApprovalsHint": "等待审核的部门预算"
+    },
+    "paymentQueue": { "readyForPayment": "待付款", "readyForPaymentHint": "付款队列中的供应商款项" },
+    "emptyQueue": "没有待处理的{{label}}",
+    "draftNeedsAttention_one": "{{count}} 份草稿申请需要您的处理",
+    "draftNeedsAttention_other": "{{count}} 份草稿申请需要您的处理",
+    "noUnfinishedDrafts": "没有未完成草稿，您已全部处理完毕",
+    "workflowItemsWaiting_one": "有 {{count}} 项工作流等待处理",
+    "workflowItemsWaiting_other": "有 {{count}} 项工作流等待处理",
+    "noWorkflowItemsWaiting": "没有等待处理的工作流项目"
+  },
+  "userGuide": "用户指南",
+  "journey": { "title": "我的申请历程", "progress": "申请进度", "description": "清楚查看您已开始的每项申请。", "keepMoving": "完成草稿并查看状态更新，让申请持续推进。", "complete": "已完成 {{count}}%" }
+}

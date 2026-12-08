@@ -1,0 +1,67 @@
+@startuml
+title Activity 01 - Login and Role-Based Route Access
+
+' Balanced sizing for a complete browser view of the exported PNG.
+skinparam dpi 96
+skinparam defaultFontSize 16
+skinparam titleFontSize 22
+skinparam activityFontSize 16
+skinparam activityDiamondFontSize 14
+skinparam ArrowFontSize 14
+
+start
+:User: Open Login page;
+:User: Enter email and password;
+:User: Click Sign in;
+
+:Frontend: Validate required email and password fields;
+if (Fields valid?) then (yes)
+  :Frontend: POST /api/login;
+
+  :Backend: Normalize email\n(trim and lowercase);
+  :Backend: Find user by email\n(case-insensitive);
+  if (User found?) then (yes)
+    :Backend: Compare submitted password\nwith stored password;
+    if (Password valid?) then (yes)
+      if (Account active?) then (yes)
+        :Backend: Return success and user profile\n(id, name, email, role, department, avatar);
+
+        :Frontend: Store user profile in localStorage;
+        :Frontend: Load and apply saved language preference if available;
+        :Frontend: Navigate to /dashboard;
+        :Frontend Router: Redirect /dashboard to /overview;
+
+        :Frontend Route Guard: Read role and department from session;
+        :Frontend Route Guard: Check access to the current route;
+        if (Role is Supplier?) then (yes)
+          :Frontend Route Guard: Deny access to /overview;
+          :Frontend Route Guard: Redirect to /supplier-overview;
+          :Frontend: Show Supplier Overview, Tracking Item\nand Settings navigation;
+        else (no)
+          :Frontend Route Guard: Allow /overview;
+          :Frontend: Show navigation permitted for the role;
+          if (Role is Manager?) then (yes)
+            :Frontend: Hide Overview statistic cards;
+          endif
+        endif
+        stop
+      else (no)
+        :Backend: Return 403 Account is deactivated;
+        :Frontend: Show login error;
+        stop
+      endif
+    else (no)
+      :Backend: Return 401 Invalid email or password;
+      :Frontend: Show login error;
+      stop
+    endif
+  else (no)
+    :Backend: Return 401 Invalid email or password;
+    :Frontend: Show login error;
+    stop
+  endif
+else (no)
+  :Frontend: Show required-field validation message;
+  stop
+endif
+@enduml

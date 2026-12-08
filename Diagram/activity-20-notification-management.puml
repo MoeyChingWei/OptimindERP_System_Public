@@ -1,0 +1,34 @@
+@startuml
+title Activity 20 - Viewing and Reading Notifications
+
+' Keep the optional notification actions in a compact vertical layout.
+!pragma useVerticalIf on
+
+|User|
+start
+:Open the notification bell
+or Notifications page;
+
+|System|
+:Load the current user's notifications;
+:Show unread count and notification list;
+
+|User|
+if (Open a notification?) then (yes)
+  :Open the notification;
+  |System|
+  :Mark the notification as read;
+  :Open the related module or record;
+else (no)
+  if (Mark all as read?) then (yes)
+    :Choose Mark all as read;
+    |System|
+    :Mark all unread notifications as read;
+  endif
+  |User|
+  :Filter, search or refresh the list;
+endif
+|User|
+:Complete notification action;
+stop
+@enduml

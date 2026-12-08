@@ -1,0 +1,239 @@
+.page {
+  padding: 20px 24px 32px;
+  background: #f7f9fc;
+}
+
+.backRow {
+  margin-bottom: 4px;
+}
+
+.backButton {
+  padding-left: 0;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+  padding: 4px 0 12px;
+  flex-wrap: wrap;
+}
+
+.title {
+  flex: 1 1 320px;
+  min-width: 280px;
+  margin: 0 !important;
+  white-space: nowrap;
+  font-size: 24px !important;
+}
+
+.headingBlock {
+  min-width: 280px;
+}
+
+.eyebrow,
+.sectionEyebrow {
+  color: #667085;
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  margin-top: 4px;
+  color: #667085;
+  font-size: 13px;
+}
+
+.controls {
+  display: flex;
+  flex: 1 1 760px;
+  min-width: 0;
+  max-width: 100%;
+  justify-content: flex-end;
+}
+
+.controls :global(.ant-space) {
+  max-width: 100%;
+  justify-content: flex-end;
+}
+
+.departmentSelect {
+  width: 180px;
+}
+
+.viewBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 4px 0 10px;
+  padding: 0 2px;
+}
+
+.sectionTitle {
+  margin-top: 2px;
+  color: #101828;
+  font-size: 18px;
+  font-weight: 650;
+}
+
+.mutedValue {
+  color: #98a2b3;
+}
+
+.nextMonthBudgetCard {
+  border: 1px solid #b7eb8f;
+  border-radius: 10px;
+  background: linear-gradient(110deg, #f6ffed, #ffffff);
+}
+
+.nextMonthBudgetContent {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nextMonthBudgetTitle {
+  margin-top: 2px;
+  color: #135200;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.nextMonthBudgetPeriod {
+  margin-top: 2px;
+  color: #667085;
+  font-size: 13px;
+}
+
+.nextMonthBudgetAmount {
+  margin-left: auto;
+  color: #237804;
+  font-size: 26px;
+  font-weight: 750;
+}
+
+.emptyState {
+  padding: 32px 16px;
+  color: #667085;
+  text-align: center;
+}
+
+.upcomingEvents {
+  margin-bottom: 16px;
+  padding: 14px 16px;
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+  background: #eff6ff;
+}
+
+.upcomingEventsTitle {
+  margin-bottom: 6px;
+  color: #1e3a5f;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.upcomingEvent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: #334155;
+  font-size: 13px;
+}
+
+.modalHint {
+  margin-bottom: 18px;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+:global(.budgetUsageCard) {
+  border: 1px solid #e4e7ec;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+:global(.budgetUsageCard .ant-card-head) {
+  min-height: 48px;
+  padding: 0 18px;
+}
+
+:global(.budgetUsageCard .ant-card-body) {
+  padding: 16px 18px 14px;
+}
+
+:global(.budgetUsageCard .ant-statistic-title) {
+  margin-bottom: 2px;
+  color: #667085;
+  font-size: 12px;
+}
+
+:global(.budgetUsageCard .ant-statistic-content) {
+  font-size: 22px;
+}
+
+:global(.budgetUsageCard .ant-progress) {
+  margin-bottom: 0;
+}
+
+.predictionGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 620px), 1fr));
+  gap: 16px;
+  align-items: stretch;
+}
+
+@media (max-width: 767px) {
+  .page {
+    padding: 16px;
+  }
+
+  .title {
+    flex-basis: 100%;
+    min-width: 0;
+    white-space: normal;
+    font-size: 22px !important;
+  }
+
+  .subtitle {
+    display: none;
+  }
+
+  .controls {
+    flex-basis: 100%;
+    justify-content: flex-start;
+  }
+
+  .controls :global(.ant-space) {
+    justify-content: flex-start;
+  }
+
+  .predictionGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .nextMonthBudgetContent {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .nextMonthBudgetAmount {
+    margin-left: 0;
+  }
+
+  .viewBar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .departmentSelect {
+    width: 160px;
+  }
+}
