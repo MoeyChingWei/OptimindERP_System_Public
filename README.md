@@ -1,6 +1,6 @@
 # OptiMind ERP Portal
 
-**English** · [简体中文](README.zh-CN.md) · [Bahasa Melayu](README.ms.md)
+**English** · [简体中文](docs/README.zh-CN.md) · [Bahasa Melayu](docs/README.ms.md)
 
 OptiMind is a Final Year Project (FYP) that brings procurement, supplier fulfilment, finance and departmental budgeting into one web application. It tracks a purchase from the initial request through approval, delivery, invoicing and payment.
 
@@ -115,10 +115,9 @@ Backend tests need a separate PostgreSQL database. Temporarily point `DATABASE_U
 
 React, TypeScript, Ant Design and Webpack power the frontend. The Express API uses Prisma and PostgreSQL. The interface is translated through i18next.
 
-- [Documentation index](DOCS-INDEX.md)
-- [System diagrams](Diagram/README.md)
-- [AI agent guide](docs/03-features/ai-agents/MULTI_AGENT_SYSTEM.md)
-- [Language guide](docs/03-features/i18n/i18n-usage-guide.md)
+- [Repository guide and AI setup references](docs/README.md)
+- [System and workflow diagrams](docs/README.md#diagrams)
+- [Language guide](docs/language.md)
 
 This repository is intended for local FYP evaluation and development. Review authentication and administrator controls before using it in a shared environment.
 
